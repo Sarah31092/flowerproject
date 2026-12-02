@@ -81,6 +81,15 @@
                         <a id="modal-flower-details-source" hidden>재배·자생지 출처</a>
                     </p>
                 </section>
+                <section id="modal-flower-story" class="modal-flower-reference" aria-labelledby="modal-flower-story-heading">
+                    <h3 id="modal-flower-story-heading">꽃의 유래와 이야기</h3>
+                    <p id="modal-flower-story-summary" class="modal-flower-description"></p>
+                    <p class="modal-flower-profile-sources" hidden><a id="modal-flower-story-source"></a></p>
+                    <div id="modal-flower-story-example" hidden>
+                        <p id="modal-flower-story-example-summary" class="modal-flower-description"></p>
+                        <p class="modal-flower-profile-sources"><a id="modal-flower-story-example-source"></a></p>
+                    </div>
+                </section>
                 <section class="modal-flower-reference" hidden>
                     <h3>색상별 꽃말</h3>
                     <ul id="modal-flower-color-meanings"></ul>
@@ -106,6 +115,6 @@
     </footer>
     <script id="selected-flower" type="application/json">{{ selected_flower | tojson }}</script>
     <script src="/static/flower-images.js?v=3"></script>
-    <script src="/static/flower-types.js?v=30"></script>
+    <script src="/static/flower-types.js?v=35"></script>
 </body>
 </html>

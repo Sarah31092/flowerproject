@@ -74,7 +74,7 @@ function render(flowers, isSearch) {
     status.textContent = isSearch
         ? `${flowers.length}개의 꽃말 정보를 찾았어요`
         : `${String(flowers.length).padStart(2, "0")} FLOWERS TO DISCOVER`;
-    results.innerHTML = flowers.map((flower, index) => {
+    results.innerHTML = flowers.map((flower) => {
         if (flower.reference_only) {
             const name = escapeHtml(flower.korean_name || flower.name);
             return `
@@ -95,7 +95,7 @@ function render(flowers, isSearch) {
                 <div class="flower-photo">
                     <img src="${image}" alt="${escapeHtml(flower.name)}" loading="lazy"
                          onerror="this.src='${fallbackImage}'">
-                    <span class="flower-number">F. ${String(index + 1).padStart(2, "0")}</span>
+                    ${flower.original_number ? `<span class="flower-number">F. ${String(flower.original_number).padStart(2, "0")}</span>` : ""}
                 </div>
                 <div class="flower-info">
                     <div class="flower-meta">

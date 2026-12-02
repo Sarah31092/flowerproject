@@ -5,12 +5,14 @@ from urllib.parse import unquote, urlencode, urlsplit, urlunsplit
 from urllib.request import urlopen
 from xml.etree import ElementTree
 
-from backend.config import settings
+from backend.config import FLOWER_CATALOG, settings
 
 
 FLOWER_API_URL = "https://apis.data.go.kr/1390804/NihhsTodayFlowerInfo01"
 KOREA_TIME = timezone(timedelta(hours=9))
 MAX_RESPONSE_BYTES = 1_000_000
+FlowerLanguageStory = dict[str, str | dict[str, str]]
+PublicFlower = dict[str, str | int | FlowerLanguageStory]
 
 
 class TodayFlowerError(Exception):
@@ -21,15 +23,19 @@ class MissingFlowerApiKey(TodayFlowerError):
     pass
 
 
-def get_today_flower() -> dict[str, str]:
+class ExcludedPublicFlower(TodayFlowerError):
+    pass
+
+
+def get_today_flower() -> PublicFlower:
     return _get_flower_for_date(_today())
 
 
-def list_public_flowers() -> list[dict[str, str]]:
+def list_public_flowers() -> list[PublicFlower]:
     return _list_for_date(_today())
 
 
-def get_public_flower(data_no: int) -> dict[str, str]:
+def get_public_flower(data_no: int) -> PublicFlower:
     return _get_detail(_today(), data_no)
 
 
@@ -38,16 +44,19 @@ def _today() -> date:
 
 
 @lru_cache(maxsize=2)
-def _get_flower_for_date(day: date) -> dict[str, str]:
+def _get_flower_for_date(day: date) -> PublicFlower:
     root = _request_flowers("selectTodayFlower01", fMonth=day.month, fDay=day.day)
-    return _single_flower(root)
+    flower = _single_flower(root)
+    if flower["data_no"] in FLOWER_CATALOG["excluded_public_flowers"]:
+        raise ExcludedPublicFlower
+    return flower
 
 
 @lru_cache(maxsize=2)
-def _list_for_date(day: date) -> list[dict[str, str]]:
+def _list_for_date(day: date) -> list[PublicFlower]:
     root = _request_flowers("selectTodayFlowerList01", pageNo=1, numOfRows=366)
     flowers = [_parse_flower(result) for result in root.findall("result")]
-    if not flowers or any(not flower["name"] or not flower["data_no"].isdigit() for flower in flowers):
+    if not flowers or any(not flower["name"] or not str(flower["data_no"]).isdigit() for flower in flowers):
         raise TodayFlowerError("upstream returned an invalid flower list")
     try:
         expected = int(root.findtext("resultCnt") or "")
@@ -57,11 +66,14 @@ def _list_for_date(day: date) -> list[dict[str, str]]:
         raise TodayFlowerError("upstream returned an incomplete flower list")
 
     today = (str(day.month), str(day.day))
-    return sorted(flowers, key=lambda flower: (flower["month"], flower["day"]) != today)
+    included = (flower for flower in flowers if flower["data_no"] not in FLOWER_CATALOG["excluded_public_flowers"])
+    return sorted(included, key=lambda flower: (flower["month"], flower["day"]) != today)
 
 
 @lru_cache(maxsize=384)
-def _get_detail(day: date, data_no: int) -> dict[str, str]:
+def _get_detail(day: date, data_no: int) -> PublicFlower:
+    if str(data_no) in FLOWER_CATALOG["excluded_public_flowers"]:
+        raise ExcludedPublicFlower
     root = _request_flowers("selectTodayFlowerView01", dataNo=data_no)
     return _single_flower(root)
 
@@ -97,14 +109,14 @@ def _request_flowers(operation: str, **parameters: int) -> ElementTree.Element:
     return root
 
 
-def _single_flower(root: ElementTree.Element) -> dict[str, str]:
+def _single_flower(root: ElementTree.Element) -> PublicFlower:
     result = root.find("result")
     if result is None or not (result.findtext("flowNm") or "").strip():
         raise TodayFlowerError("upstream returned no flower")
     return _parse_flower(result)
 
 
-def _parse_flower(result: ElementTree.Element) -> dict[str, str]:
+def _parse_flower(result: ElementTree.Element) -> PublicFlower:
     fields = {
         "data_no": "dataNo",
         "month": "fMonth",
@@ -119,7 +131,12 @@ def _parse_flower(result: ElementTree.Element) -> dict[str, str]:
         "habitat": "fType",
         "publisher": "publishOrg",
     }
-    flower = {name: (result.findtext(tag) or "").strip() for name, tag in fields.items()}
+    flower: PublicFlower = {name: (result.findtext(tag) or "").strip() for name, tag in fields.items()}
+    data_no = str(flower["data_no"])
+    if number := FLOWER_CATALOG["public_numbers"].get(data_no):
+        flower["original_number"] = number
+    if story := FLOWER_CATALOG["public_stories"].get(data_no):
+        flower["flower_language_story"] = story
     for index in range(1, 4):
         image = urlsplit((result.findtext(f"imgUrl{index}") or "").strip())
         if (

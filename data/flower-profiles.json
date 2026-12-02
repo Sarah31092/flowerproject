@@ -1,5 +1,10 @@
 {
   "Abatina": {
+    "flower_language_story": {
+      "summary": "19세기 작가 캐럴라인 커틀랜드는 작은 꽃다발로 상대의 태도를 꾸짖는 예를 들었습니다. 그 꽃다발에서 아바티아는 ‘변덕스럽다’는 뜻을 맡았습니다. 여러 꽃의 뜻을 이어 붙여 한 문장을 전하던 사례입니다.",
+      "source_title": "뉴욕식물원 표본관 · Tussie-mussies",
+      "source_url": "https://sweetgum.nybg.org/science/the-hand-lens/explore/narratives-details/?irn=7166"
+    },
     "scientific_name": "Abatia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q2341769",
     "description": "아바티아속(Abatia)은 중앙아메리카와 남아메리카에 자라는 버드나무과 나무 약 10종을 포함합니다. 분류 체계에 따라 과거에는 다른 과로 분류되기도 했습니다.",
@@ -12,6 +17,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1326986493"
   },
   "Acanthus": {
+    "flower_language_story": {
+      "summary": "고대 건축가 칼리마코스가 바구니 주위를 감싸 자란 아칸서스 잎에서 코린트식 기둥머리 장식의 영감을 얻었다는 이야기가 전해집니다. 뒤몽의 꽃말 책은 이 일화를 아칸서스와 ‘예술’의 상징을 연결하는 배경으로 소개합니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 140쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Acanthus mollis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q136648",
     "description": "아칸서스(Acanthus mollis)는 지중해 지역이 원산지인 쥐꼬리망초과의 여러해살이풀입니다. 가장자리가 깊게 갈라지거나 톱니 모양인 큰 잎이 땅 가까이에서 둥글게 모여 자랍니다.",
@@ -24,18 +34,12 @@
     "care": "씨앗이나 뿌리 조각으로 번식합니다. 쉽게 퍼질 수 있어 심는 위치와 번지는 범위를 살핍니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1382971650"
   },
-  "Aloe": {
-    "korean_name": "알로에",
-    "scientific_name": "Aloe",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q127134",
-    "description": "알로에(Aloe, 영어: /ælˈoʊi/, /ˈæloʊi, ˈæloʊ/)는 크산토로이아과 알로에속의 여러해살이 다육식물(사막식물)로 노회(蘆薈), 나무노회라고도 하는데, 노회는 알로에의 '로에'를 음차(音借)한 것이다. 중동, 마다가스카르, 아프리카 남부가 원산지로 약 200여 종류가 있다. 이집트·그리스·로마에서는 기원전부터 재배되고 있었다고 한다. 종자 또는 꺾꽂이로 번식하며 소형종은 분재된다. 남북아메리카, 유럽에서는 알로에베라로도 알려진 바베이도스알로에를 재배하는데 이 종류들은 흔히 볼 수 있는 원예 식물이기도 하다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A1%9C%EC%97%90",
-    "usage": "정원이나 화분에서 관상용 다육식물로 기릅니다.",
-    "habitat": "열대·남부 아프리카와 마다가스카르, 아라비아반도, 인도양 일대 등에 원산지를 둔 종이 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387369924"
-  },
   "Amaryllis": {
+    "flower_language_story": {
+      "summary": "1843년 꽃말 사전은 정성을 들여 키워도 좀처럼 꽃을 피우지 않는다고 여긴 원예가들이 아마릴리스에 ‘자부심’이라는 뜻을 붙였다고 설명합니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 291쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/291/mode/1up"
+    },
     "scientific_name": "Amaryllis belladonna",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q159792",
     "description": "아마릴리스(Amaryllis belladonna)는 남아프리카의 케이프 지역이 원산지입니다. 관상용으로 널리 재배되며 포르투갈, 코르시카, 카나리아 제도 등에서는 야생에서도 자랍니다.",
@@ -49,6 +53,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1384735805"
   },
   "Anemone": {
+    "flower_language_story": {
+      "summary": "19세기 꽃말 책에 실린 한 전설에서 아네모네는 서풍 제피로스의 사랑을 받은 요정입니다. 꽃의 여신 플로라는 질투 끝에 그녀를 쫓아내 꽃으로 바꿉니다. 뒤몽의 책은 이 이야기를 ‘버림받은 사랑’을 뜻하는 아네모네의 꽃말과 함께 전합니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 122쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "바람꽃속",
     "scientific_name": "Anemone",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q158286",
@@ -59,19 +68,12 @@
     "usage": "여러 종과 개량 품종을 정원에 심어 꽃을 감상합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386761925"
   },
-  "Angelica": {
-    "korean_name": "안젤리카",
-    "scientific_name": "Angelica archangelica",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q207745",
-    "description": "안젤리카(Angelica archangelica)는 미나리과에 속하는 두해살이 식물이다. 이 식물의 아종 중 일부는 향기로운 식용 줄기와 뿌리를 얻기 위해 재배된다. 미나리과에 속하는 다른 여러 종과 마찬가지로, 독성이 있는 여러 식물(코늄, 어수리속, 기타 등등)과 외형이 비슷하므로 확실하게 식별되지 않은 경우에는 섭취하지 말아야 한다. 동의어로는 Archangelica officinalis Hoffm. 및 Angelica officinalis Moench. 등이 있다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%A0%A4%EB%A6%AC%EC%B9%B4_(%EC%8B%9D%EB%AC%BC)",
-    "care": "물가처럼 흙이 촉촉한 곳에서 잘 자랍니다.",
-    "habitat": "러시아와 북유럽 등에서 야생으로 자라며, 강이나 물이 고이는 곳 주변의 습한 토양에서 볼 수 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1306190612",
-    "usage": "재배한 안젤리카의 향이 나는 줄기와 뿌리는 제과와 향료에 쓰입니다."
-  },
   "Apple blossom": {
+    "flower_language_story": {
+      "summary": "1843년 꽃말 사전은 사과꽃이 아름다운 데다 훗날 좋은 열매까지 맺으므로 장미보다 더 마음이 갈 수 있다고 풀이합니다. 그 비유를 통해 사과꽃에 ‘각별한 애정’이라는 뜻을 연결했습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 290쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/290/mode/1up"
+    },
     "korean_name": "사과꽃",
     "taxonomy_source": "https://powo.science.kew.org/taxon/726282-1",
     "description": "사과나무는 봄에 꽃을 피웁니다. 분홍빛 꽃봉오리가 달리는 품종도 있으며, 서로 다른 품종 사이에 꽃가루가 옮겨져 열매를 맺습니다.",
@@ -80,18 +82,12 @@
     "scientific_name": "Malus domestica",
     "care": "건조한 시기에는 물을 주고, 가지치기는 강추위가 지나고 새로 자라기 시작하기 전에 합니다."
   },
-  "Arborvitae": {
-    "korean_name": "눈측백속",
-    "scientific_name": "Thuja",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q147255",
-    "description": "눈측백속(-側柏屬, 학명: Thuja 투야)은 측백나무과의 속이다. 다섯 종으로 이루어져 있으며, 3종은 동아시아에, 2종은 북아메리카에 분포한다. 눈측백속은 단계통군 속이며, 나한백속과 자매군이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%88%88%EC%B8%A1%EB%B0%B1%EC%86%8D",
-    "habitat": "동아시아와 북아메리카에 분포합니다.",
-    "usage": "관상수나 생울타리로 심습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1381129458"
-  },
   "Aster": {
+    "flower_language_story": {
+      "summary": "잉그램은 다른 꽃이 드물어질 때 피는 아스터를, 꽃의 여신 플로라가 떠나기 전에 뒤늦게 떠올린 마지막 생각에 빗댔습니다. 이 늦은 개화가 ‘뒤늦게 떠오른 생각’이라는 꽃말을 설명합니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 158쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n157/mode/1up"
+    },
     "korean_name": "참취속",
     "scientific_name": "Aster",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q517130",
@@ -102,6 +98,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387210691"
   },
   "Bachelor’s button": {
+    "flower_language_story": {
+      "summary": "잉그램은 수레국화의 뜻을 ‘섬세함’이라 소개합니다. 그가 인용한 글은 하늘빛 꽃을 이루는 작은 꽃 하나하나를 정교한 꽃병에 빗댔습니다. 가까이서 보이는 촘촘한 꽃의 구조가 이 상징을 이해하는 실마리입니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 339쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n338/mode/1up"
+    },
     "korean_name": "수레국화",
     "scientific_name": "Centaurea cyanus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156921",
@@ -111,33 +112,12 @@
     "usage": "다양한 꽃 색을 감상하는 관상용으로 기릅니다.",
     "public_data_no": "205"
   },
-  "Sweet Basil": {
-    "korean_name": "바질",
-    "scientific_name": "Ocimum basilicum",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q38859",
-    "description": "바질(Ocimum basilicum, 영어: basil, great basil 또는 Saint-Joseph's-wort)은 꿀풀목 꿀풀과 속한 한해살이풀이다. 키는 2에서6cm 정도이며 잎은 연한 녹색의 타원형으로 길이 1.5~5cm, 너비 1~3cm 정도이다. 향이 강하게 나므로 향신료 또는 방향제로 쓰인다. 열대 아시아가 원산이며 번식은 주로 씨앗으로 한다. 참고로, 바질은 10월 15일의 탄생화이다. ‘바질’이라는 말은 ‘왕’이라는 뜻의 그리스어 바실레우스(βασιλευς)에서 온 것이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%A7%88",
-    "usage": "향이 나는 잎을 향신료로 활용합니다.",
-    "care": "추위에 약하므로 따뜻하고 햇볕이 충분한 곳에서 기릅니다.",
-    "habitat": "인도 등 아시아의 열대·아열대 지역에서 유래했으며 재배를 통해 널리 퍼졌습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375753314"
-  },
-  "Bay tree": {
-    "korean_name": "월계수",
-    "scientific_name": "Laurus nobilis",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q26006",
-    "description": "월계수(月桂樹, bay laurel)는 지중해 연안이 원산지로, 한반도에는 경남, 전남 지방에 주로 분포한다. 상록교목으로 높이 15 m 내외로 자라고 나무껍질은 검은 회색이며 가지와 잎이 무성하다. 잎은 어긋나고 딱딱하며 긴 타원형 또는 피침형으로서 짙은 녹색이고 가장자리는 파상(波狀)이며 문지르면 향기가 난다. 꽃은 이가화로, 4~5월에 황색으로 피며 잎겨드랑이에 모여 달린다. 꽃잎은 4개, 수술은 8~14개, 암술은 1개이다. 장과는 타원상 구형이고 10월에 흑자색으로 익는다. 고대 올림픽에서 승자에게 월계수잎이 달린 가지로 만든 관을 주어 명예의 표지로 삼았는데 이것을 월계관이라고.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EA%B3%84%EC%88%98",
-    "details_source": "https://www.nihhs.go.kr/usr/persnal/Flower_library.do",
-    "details_publisher": "농촌진흥청 국립원예특작과학원",
-    "usage": "남부 지역의 관상수나 실내 관엽식물로 기르며, 잎은 향신료로 쓰입니다.",
-    "care": "물 빠짐이 좋은 반그늘에서 기르고 꺾꽂이로 번식합니다. 추위에 약해 중부 이북에서는 노지 월동이 어렵습니다.",
-    "habitat": "지중해 연안의 숲과 암석 지대에서 자랍니다.",
-    "public_data_no": "110"
-  },
   "Begonia": {
+    "flower_language_story": {
+      "summary": "베고니아 중에는 잎의 양쪽 모양이 서로 다른 종류가 있습니다. HanaPrime은 한쪽으로 기운 듯한 이 잎 모양에서 ‘짝사랑’이라는 꽃말이 나왔다고 설명합니다.",
+      "source_title": "HanaPrime · 베고니아 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/perpetual-begonia/"
+    },
     "korean_name": "베고니아속",
     "scientific_name": "Begonia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q158617",
@@ -150,6 +130,11 @@
     "habitat": "주로 열대와 아열대에 분포하며, 많은 종이 숲의 그늘진 하층에서 자랍니다."
   },
   "Belledonna": {
+    "flower_language_story": {
+      "summary": "그리너웨이는 벨라돈나풀에 ‘침묵’이라는 뜻을 붙였습니다. 이 꽃말 사전에서는 침묵처럼 말로 전하기 어려운 뜻도 꽃 이름 하나와 짝지어 기록했습니다.",
+      "source_title": "Kate Greenaway · Language of Flowers (1884)",
+      "source_url": "https://www.gutenberg.org/ebooks/31591"
+    },
     "korean_name": "벨라돈나풀",
     "scientific_name": "Atropa bella-donna",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156091",
@@ -159,18 +144,12 @@
     "habitat": "유럽 남부·중부·동부, 아프리카 북서부, 아시아 남서부의 온대 지역에 자생합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1382702036"
   },
-  "Bittersweet": {
-    "scientific_name": "Solanum dulcamara",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q147707",
-    "description": "Solanum dulcamara는 가지과 가지속에 속하는 덩굴식물입니다. 감자와 토마토와 같은 속에 속하며, 영어로는 비터스위트 나이트셰이드라고도 부릅니다.",
-    "description_lang": "ko",
-    "description_source": "https://en.wikipedia.org/wiki/Solanum_dulcamara",
-    "description_translated": true,
-    "korean_name": "비터스위트 나이트셰이드",
-    "habitat": "유럽·동아시아·북아프리카가 원산지입니다. 습지나 강가 숲의 나무 아래처럼 습한 곳에서 흔히 자랍니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385124586"
-  },
   "Black-eyed Susan": {
+    "flower_language_story": {
+      "summary": "수잔루드베키아의 영어 이름 ‘블랙아이드 수전’은 18세기 영국 시인 존 게이의 동명 시에서 따왔을 가능성이 있습니다. 시와 꽃 이름의 관계는 여러 이름 유래설 가운데 하나입니다.",
+      "source_title": "위스콘신대학교 오클레어 · 식물 이름 자료",
+      "source_url": "https://www.chem.uwec.edu/putnam/Index-of-Names-web-version.pdf#page=5"
+    },
     "scientific_name": "Rudbeckia hirta",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q2532820",
     "description": "루드베키아(Rudbeckia hirta)는 북아메리카가 원산지인 국화과 식물입니다. 키가 약 1m까지 자라며 데이지를 닮은 노란 꽃을 피웁니다. 여러 원예 품종이 있고 미국 메릴랜드주의 주화입니다.",
@@ -183,6 +162,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387707353"
   },
   "Bluebell": {
+    "flower_language_story": {
+      "summary": "영국 숲의 블루벨을 둘러싸고 요정 이야기가 전해집니다. 블루벨 화관을 쓰면 진실만 말할 수 있고, 꽃을 찢지 않고 뒤집으면 사랑하는 사람의 마음을 얻는다는 전승도 있습니다.",
+      "source_title": "Woodland Trust · 잉글리시 블루벨 전승",
+      "source_url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/bluebell/"
+    },
     "scientific_name": "Hyacinthoides non-scripta",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q164013",
     "description": "잉글리시 블루벨(Hyacinthoides non-scripta)은 알뿌리가 있는 여러해살이풀입니다. 이베리아반도 북서부에서 브리튼 제도에 이르는 대서양 연안에 자생하며, 정원에서도 흔히 기릅니다.",
@@ -194,6 +178,11 @@
     "habitat": "이베리아반도 북서부에서 브리튼 제도까지 이어지는 대서양 연안에서 자랍니다."
   },
   "Borage": {
+    "flower_language_story": {
+      "summary": "보리지의 잎은 털이 많고 거칠지만, 1843년 꽃말 사전은 이 식물의 좋은 점과 거친 겉모습을 나란히 놓았습니다. 겉은 투박해도 마음은 따뜻한 사람을 떠올리게 해 ‘무뚝뚝함’의 상징으로 설명했습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 264쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/264/mode/1up"
+    },
     "korean_name": "보리지",
     "scientific_name": "Borago officinalis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q147075",
@@ -206,6 +195,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1383953100"
   },
   "Butterfly weed": {
+    "flower_language_story": {
+      "summary": "버터플라이 위드는 제왕나비와 그 가까운 종류의 애벌레가 먹고 자라는 식물입니다. 플로리다대학교의 식물 자료는 이 꽃과 나비의 관계를 소개합니다.",
+      "source_title": "플로리다대학교 IFAS · 버터플라이 위드",
+      "source_url": "https://ask.ifas.ufl.edu/publication/fp050"
+    },
     "scientific_name": "Asclepias tuberosa",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q311131",
     "description": "Asclepias tuberosa는 북아메리카 동부와 남서부에 자생하는 박주가리류 식물입니다. 선명한 꽃과 풍부한 꿀이 나비를 끌어들여 영어로 버터플라이 위드라고 부릅니다.",
@@ -219,6 +213,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1364188687"
   },
   "Camellia, pink": {
+    "flower_language_story": {
+      "summary": "분홍 동백의 꽃말에는 ‘겸손한 아름다움’이 있습니다. 일본 꽃말 자료에서는 동백이 아름답게 피면서도 향기가 두드러지지 않는 점을 ‘겸손’이라는 뜻과 연결합니다.",
+      "source_title": "花言葉-由来 · 분홍 동백 꽃말",
+      "source_url": "https://hananokotoba.com/tsubaki/"
+    },
     "korean_name": "분홍 동백",
     "scientific_name": "Camellia japonica",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q160121",
@@ -231,6 +230,11 @@
     "usage": "꽃을 감상하는 관상용으로 재배합니다."
   },
   "Camellia, red": {
+    "flower_language_story": {
+      "summary": "그리너웨이는 붉은 동백에 ‘겉으로 내세우지 않는 훌륭함’이라는 뜻을 실었습니다. 같은 책에서 흰 동백에는 ‘더할 나위 없는 사랑스러움’이라는 별도의 뜻을 붙였습니다. 꽃색이 뜻을 가르는 기준이 된 사례입니다.",
+      "source_title": "Kate Greenaway · Language of Flowers (1884)",
+      "source_url": "https://www.gutenberg.org/ebooks/31591"
+    },
     "korean_name": "붉은 동백",
     "scientific_name": "Camellia japonica",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q160121",
@@ -243,6 +247,11 @@
     "usage": "꽃을 감상하는 관상용으로 재배합니다."
   },
   "Camellia, white": {
+    "flower_language_story": {
+      "summary": "그리너웨이는 흰 동백에 ‘더할 나위 없는 사랑스러움’이라는 뜻을 실었습니다. 붉은 동백은 소박한 훌륭함을 나타낸다고 적어, 같은 종류의 꽃이라도 색에 따라 다른 칭찬을 전하게 했습니다.",
+      "source_title": "Kate Greenaway · Language of Flowers (1884)",
+      "source_url": "https://www.gutenberg.org/ebooks/31591"
+    },
     "korean_name": "흰 동백",
     "scientific_name": "Camellia japonica",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q160121",
@@ -255,6 +264,11 @@
     "usage": "꽃을 감상하는 관상용으로 재배합니다."
   },
   "Candytuft": {
+    "flower_language_story": {
+      "summary": "필립스는 이베리스속의 한 종류가 여름의 더위와 겨울의 추위에도 꽃을 피운다고 소개합니다. 그는 날씨에 아랑곳하지 않는 듯한 모습을 ‘무관심’에 빗댔습니다. 그리너웨이의 사전에도 같은 뜻이 실려 있습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 184쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/184/mode/1up"
+    },
     "korean_name": "이베리스",
     "scientific_name": "Iberis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q158380",
@@ -267,6 +281,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1369297991"
   },
   "Chamomile": {
+    "flower_language_story": {
+      "summary": "그리너웨이의 꽃말 사전은 캐모마일을 ‘역경 속의 활력’에 연결했습니다. 19세기 꽃말 책에서 어려움을 겪는 사람에게 기운을 북돋우는 뜻으로 쓰인 사례입니다.",
+      "source_title": "Kate Greenaway · Language of Flowers (1884)",
+      "source_url": "https://www.gutenberg.org/ebooks/31591"
+    },
     "korean_name": "저먼캐모마일",
     "scientific_name": "Matricaria chamomilla",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q28437",
@@ -277,19 +296,12 @@
     "care": "봄이나 가을에 씨를 뿌릴 수 있습니다. 씨앗이 자연스럽게 떨어져 이듬해에 다시 자라기도 합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375671188"
   },
-  "Chives": {
-    "korean_name": "차이브",
-    "scientific_name": "Allium schoenoprasum",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q51148",
-    "description": "차이브(영어: chive)는 부추속의 여러해살이 풀로, 아시아, 유럽, 북아메리카에서 자생한다. 골파라 부르기도 한다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%9D%B4%EB%B8%8C",
-    "habitat": "아시아, 유럽, 북아메리카에 자생합니다.",
-    "usage": "잎과 꽃대를 요리의 향을 내는 데 씁니다.",
-    "care": "햇볕이 충분하고 유기물이 많으며 물이 잘 빠지는 흙에서 기릅니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1368912750"
-  },
   "Clematis": {
+    "flower_language_story": {
+      "summary": "잉그램은 한 옛이야기에서 사람들이 동정을 얻으려 으아리로 상처를 꾸며 보였다는 말을 전합니다. 이 속임수 이야기를 으아리의 ‘책략’이라는 꽃말과 연결했습니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 278쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n277/mode/1up"
+    },
     "korean_name": "으아리속",
     "scientific_name": "Clematis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157634",
@@ -301,6 +313,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1374208515"
   },
   "Clover": {
+    "flower_language_story": {
+      "summary": "아일랜드 전승에서는 성 파트리치오가 한 줄기에 달린 세 잎을 보여 주며 삼위일체를 설명했다고 합니다. 아일랜드 국립박물관은 이 설명이 후대에 전해진 이야기라고 소개합니다. 세 잎의 토끼풀을 닮은 샴록은 성 파트리치오와 아일랜드를 나타내는 상징으로 쓰입니다.",
+      "source_title": "National Museum of Ireland · St. Patrick",
+      "source_url": "https://source.museum.ie/en-IE/Collections-Research/Folklife-Collections/Folklife-Collections-List-%281%29/Religion-and-Calendar-Customs/St-Patrick"
+    },
     "korean_name": "토끼풀속",
     "scientific_name": "Trifolium",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q101538",
@@ -314,6 +331,16 @@
     "public_data_no": "213"
   },
   "Columbine": {
+    "flower_language_story": {
+      "summary": "매발톱꽃의 ‘어리석음’이라는 꽃말을 두고, 1843년 꽃말 사전은 꽃의 여러 색이나 광대의 모자처럼 끝이 굽은 꿀주머니에서 비롯됐을 가능성을 들었습니다. 책에서도 두 설명 가운데 어느 쪽인지 확정하지 않았습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 274쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/274/mode/1up",
+      "related_example": {
+        "summary": "뉴욕식물원 도서관은 매발톱꽃의 모습에서 비둘기를 떠올려 기독교에서 성령을 나타내는 꽃으로 보기도 했다고 소개합니다.",
+        "source_title": "뉴욕식물원 도서관 · The Language of Flowers",
+        "source_url": "https://libguides.nybg.org/languageflowers"
+      }
+    },
     "korean_name": "매발톱속",
     "scientific_name": "Aquilegia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q147641",
@@ -325,6 +352,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387561491"
   },
   "Coreopsis": {
+    "flower_language_story": {
+      "summary": "그리너웨이는 금계국속을 ‘언제나 명랑함’에 연결했습니다. 단편적인 뜻을 모은 19세기 꽃말 사전에서 금계국을 밝은 성품을 표현하는 데 쓴 사례입니다.",
+      "source_title": "Kate Greenaway · Language of Flowers (1884)",
+      "source_url": "https://www.gutenberg.org/ebooks/31591"
+    },
     "scientific_name": "Coreopsis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q1362995",
     "description": "금계국속(Coreopsis)은 국화과에 속하는 꽃식물 무리입니다. 영어로 칼리옵시스나 틱시드라고도 부르며, 틱시드라는 이름은 다른 식물에도 쓰입니다.",
@@ -336,17 +368,6 @@
     "care": "배수가 잘되는 흙에 심습니다. 시든 꽃을 제거하면 원치 않는 씨앗 번짐을 줄일 수 있습니다.",
     "habitat": "북아메리카의 일부 종은 미국 동부와 캐나다의 길가나 탁 트인 들에서 자랍니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1326446016"
-  },
-  "Coriander": {
-    "korean_name": "고수",
-    "scientific_name": "Coriandrum sativum",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q41611",
-    "description": "고수(영어: coriander, cilantro) 또는 빈대풀은 미나리과에 딸린 한해살이풀이다. 동유럽 원산이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%88%98_(%EC%8B%9D%EB%AC%BC)",
-    "usage": "생잎과 말린 씨앗을 요리의 향신료로 씁니다.",
-    "habitat": "지중해 분지에서 유래했으며, 서아시아와 유럽 남부에서도 야생으로 자랍니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1388132118"
   },
   "Crab blossom": {
     "scientific_name": "Malus × floribunda",
@@ -360,6 +381,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1370287482"
   },
   "Crocus": {
+    "flower_language_story": {
+      "summary": "크로커스는 봄이 시작될 무렵 일찍 피는 꽃입니다. 뒤몽은 이른 봄을 인생의 시작에 빗대어 크로커스에 ‘젊음’이라는 뜻을 연결했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 23쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "크로커스",
     "scientific_name": "Crocus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157806",
@@ -374,6 +400,11 @@
     "public_data_no": "16"
   },
   "Cyclamen": {
+    "flower_language_story": {
+      "summary": "필립스는 시클라멘이 꽃잎을 위로 펼치면서도 꽃의 중심은 하늘을 향해 들지 않는다고 설명했습니다. 아래를 향한 꽃의 자세가 자신을 앞세우지 않는 사람을 떠올리게 해 ‘수줍음’을 나타낸다는 해석입니다.",
+      "source_title": "Henry Phillips · Floral Emblems · Diffidence",
+      "source_url": "https://archive.org/details/floralemblems00phi"
+    },
     "korean_name": "시클라멘속",
     "scientific_name": "Cyclamen",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q147295",
@@ -386,6 +417,16 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1370137710"
   },
   "Daffodil": {
+    "flower_language_story": {
+      "summary": "그리스 신화의 나르키소스는 샘에 비친 자기 모습을 사랑하다가 그 자리에서 생을 마쳤고, 그가 수선화로 변했다고 전해집니다. 19세기 꽃말 책에서는 이 신화를 바탕으로 수선화를 ‘자기애’의 상징으로 풀이했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 65쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779",
+      "related_example": {
+        "summary": "모건 소장 중세 필사본 《장미 이야기》에는 나르키소스가 샘에 비친 자기 모습을 바라보는 장면이 그려져 있습니다.",
+        "source_title": "The Morgan Library & Museum · Narcissus Admires Himself",
+        "source_url": "https://www.themorgan.org/collection/Illuminating-Fashion/4"
+      }
+    },
     "korean_name": "수선화",
     "scientific_name": "Narcissus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q29465",
@@ -400,6 +441,11 @@
     "public_data_no": "5"
   },
   "Dahlia": {
+    "flower_language_story": {
+      "summary": "앙리에타 뒤몽은 다알리아의 큰 꽃과 높이 자라는 당당한 모습에서 품위와 우아함을 읽었습니다. 꽃의 생김새와 자라는 모습이 ‘우아함과 품위’라는 꽃말에 이어진 사례입니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 154쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "다알리아속",
     "scientific_name": "Dahlia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q130918",
@@ -413,19 +459,12 @@
     "habitat": "중앙아메리카의 고원에 자생합니다.",
     "public_data_no": "218"
   },
-  "Dill": {
-    "korean_name": "딜",
-    "scientific_name": "Anethum graveolens",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q26686",
-    "description": "딜(dill, Anethum graveolens)은 허브의 일종으로, 자라는 장소에 따라 여러해살이 허브, 한해살이 허브로 불린다. Anethum 속의 유일한 종이며, 시라(蒔蘿), 소회향(小茴香)으로도 부른다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%94%9C",
-    "care": "햇볕이 충분하고 따뜻한 곳에 심으며, 비옥하고 배수가 잘되는 흙이 좋습니다.",
-    "habitat": "북아프리카, 이란과 아라비아반도가 원산지입니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1373033162",
-    "usage": "향이 나는 잎과 씨앗을 요리의 재료나 향신료로 씁니다."
-  },
   "Edelweiss": {
+    "flower_language_story": {
+      "summary": "알프스의 가파른 바위틈에서 자라는 에델바이스를 얻으려면 위험을 감수해야 한다는 이야기가 전해졌습니다. 19세기 소설과 산악 문화에서 이 꽃을 얻는 일이 대담함의 증거처럼 묘사되면서, 에델바이스는 용기와 헌신의 상징이 됐습니다.",
+      "source_title": "영문 위키백과 · Edelweiss",
+      "source_url": "https://en.wikipedia.org/wiki/Edelweiss#Symbolic_uses"
+    },
     "korean_name": "에델바이스",
     "scientific_name": "Leontopodium nivale",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q178265",
@@ -437,27 +476,12 @@
     "habitat": "알프스, 피레네, 이탈리아 아펜니노산맥의 석회암이 많은 고산 지대에서 자랍니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380591919"
   },
-  "Fennel": {
-    "korean_name": "회향",
-    "scientific_name": "Foeniculum vulgare",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q43511",
-    "description": "회향(茴香, 학명: Foeniculum vulgare, 영어: fennel)은 미나리과에 속하는 다년생 식물로서 회향속의 종이다. 잎에는 솜털이 나고 노란 꽃이 피며, 지중해 연안이 원산지이다. 하지만 로마 제국 시절 식민지 지역으로 퍼지면서 여러 곳으로 퍼졌고 강둑이나 해안가에서는 어디서나 잘 자생한다. 향기가 나며 맛이 좋은 약초로 알려져 있어 고급 요리에 걸맞은 식재료로 손꼽힌다. 의학적 효험도 좋은 재료로 불린다. 전구 모양과 흡사한 줄기도 쓴다. 신약성경에서 예수는 바리새인들을 질책하며 회향을 언급했다. (마태복음 23:23)",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%ED%9A%8C%ED%96%A5",
-    "usage": "향이 있는 잎과 씨를 요리에 쓰는 허브입니다.",
-    "habitat": "지중해 연안이 원산지입니다."
-  },
-  "Fern": {
-    "korean_name": "양치류",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q80005",
-    "description": "양치류(羊齒類, 영어: fern)는 약 12,000여 종의 식물을 포함하고 있는 관다발식물의 일종이다. 양치류는 종자식물과 마찬가지로 관다발이 분화되어 있으며, 잎·줄기·뿌리의 구별이 뚜렷한 경엽식물이다. 특히, 관다발의 분화는 식물의 계통과 밀접한 관계가 있어서, 진화 과정을 밝히는 데 중요한 역할을 한다. 또한, 꽃을 피우는 대신에 포자체(양치식물의 몸)에서 독립 생활을 영위하는 배우체(전엽체)를 만들어, 이들 포자체와 배우체는 규칙적인 세대 교번을 한다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%96%91%EC%B9%98%EB%A5%98",
-    "habitat": "전 세계에 분포하며 특히 열대 우림에서 종류가 다양합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386543146",
-    "usage": "잎을 감상하기 위해 관상용으로 기르는 종류가 있습니다."
-  },
   "Forget-me-not": {
+    "flower_language_story": {
+      "summary": "옛 독일 전설에서는 한 청년이 약혼녀에게 꽃을 건네려고 도나우강에 뛰어듭니다. 물살에 휩쓸린 그는 마지막 힘으로 꽃을 강가에 던지며 ‘나를 잊지 마세요’라고 외칩니다. 이 전설은 물망초의 영어 이름과 꽃말에 담긴 뜻을 설명합니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 116쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "개꽃마리속",
     "scientific_name": "Myosotis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q147149",
@@ -468,6 +492,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380510856"
   },
   "Gardenia": {
+    "flower_language_story": {
+      "summary": "최치원은 지증 화상 비명에서 스님의 덕이 멀리 알려지는 모습을 치자꽃 향기가 퍼지는 모습에 비겼습니다. 치자의 향기가 사람의 덕을 나타내는 데 쓰인 고전의 사례입니다.",
+      "source_title": "한국고전종합DB · 고운집 제3권 · 지증 화상 비명",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_0002A_0060_010_0020"
+    },
     "korean_name": "치자나무",
     "scientific_name": "Gardenia jasminoides",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q1072101",
@@ -479,6 +508,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1370188686"
   },
   "Geranium": {
+    "flower_language_story": {
+      "summary": "쥐손이풀속을 영어로 ‘크레인스빌’이라 부르는 것은 길고 뾰족한 열매가 학의 부리를 닮았기 때문입니다. 영국 왕립원예협회는 이 열매 모양을 별명의 유래로 소개합니다.",
+      "source_title": "영국 왕립원예협회 · 쥐손이풀속",
+      "source_url": "https://www.rhs.org.uk/plants/geranium"
+    },
     "korean_name": "쥐손이풀속",
     "scientific_name": "Geranium",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157211",
@@ -490,6 +524,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1379331146"
   },
   "Gladiolus": {
+    "flower_language_story": {
+      "summary": "글라디올러스라는 이름은 라틴어로 ‘작은 칼’을 뜻합니다. 길고 뾰족한 잎이 칼을 닮아 붙은 이름으로, 꽃말에서 이 꽃을 굳센 성품이나 무장을 연상시키는 상징으로 읽는 배경이 됩니다.",
+      "source_title": "영문 위키백과 · Gladiolus",
+      "source_url": "https://en.wikipedia.org/wiki/Gladiolus"
+    },
     "korean_name": "글라디올러스",
     "scientific_name": "Gladiolus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156207",
@@ -502,6 +541,11 @@
     "habitat": "지중해 유럽과 아프리카에 자생하며, 남아프리카 케이프 지역에 다양한 종이 분포합니다."
   },
   "Goldenrod": {
+    "flower_language_story": {
+      "summary": "에밀리 디킨슨이 소장했던 앨미라 펠프스의 1852년 식물학 교재는 미역취속을 ‘격려’와 연결했습니다. 펠프스는 꽃을 사람의 감정과 성품을 표현하는 데도 쓸 수 있다고 보았습니다.",
+      "source_title": "뉴욕식물원 도서관 · 꽃말 색인",
+      "source_url": "https://libguides.nybg.org/c.php?g=655076&p=4597819"
+    },
     "taxonomy_source": "https://en.wikipedia.org/wiki/Goldenrod",
     "description": "골든로드는 주로 미역취속(Solidago)에 속하는 여러 국화과 식물을 가리키는 이름입니다. 과거에는 미역취속에 포함했지만 오늘날에는 별도의 속으로 분류하는 식물도 있습니다.",
     "description_lang": "ko",
@@ -513,6 +557,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1300023315"
   },
   "Heliotrope": {
+    "flower_language_story": {
+      "summary": "뒤몽은 헬리오트로프가 해를 향해 고개를 돌린다고 여긴 당시의 관찰을 소개합니다. 한곳을 바라보는 그 이미지에서 한 사람에게 마음을 쏟는 ‘헌신적인 사랑’을 읽었습니다.",
+      "source_title": "The Floral Offering (1853) · PDF 116쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n115/mode/1up"
+    },
     "scientific_name": "Heliotropium arborescens",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q159153",
     "description": "헬리오트로프(Heliotropium arborescens)는 볼리비아, 콜롬비아, 페루가 원산지인 꽃식물입니다. 영어로 가든 헬리오트로프 또는 체리 파이라고도 부릅니다.",
@@ -524,6 +573,11 @@
     "public_data_no": "269"
   },
   "Hibiscus": {
+    "flower_language_story": {
+      "summary": "무궁화속의 원예식물인 히비스커스는 한 송이가 하루 남짓 피고 새 꽃이 이어서 핍니다. 이 자료에서는 꽃이 아름답게 피었다가 금세 지는 모습에서 ‘섬세한 아름다움’이라는 뜻이 나왔다고 설명합니다.",
+      "source_title": "HanaPrime · 히비스커스 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/hibiscus/"
+    },
     "korean_name": "무궁화속",
     "scientific_name": "Hibiscus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157124",
@@ -534,20 +588,12 @@
     "habitat": "중국과 동아프리카 등 열대와 따뜻한 온대의 여러 지역에 종별로 분포합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1382085559"
   },
-  "Holly": {
-    "scientific_name": "Ilex aquifolium",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q192190",
-    "description": "유럽호랑가시나무(Ilex aquifolium)는 감탕나무과 식물로, 유럽 서부와 남부, 아프리카 북서부, 아시아 남서부에 자생합니다. 영어로 크리스마스 홀리라고도 부릅니다.",
-    "description_lang": "ko",
-    "description_source": "https://en.wikipedia.org/wiki/Ilex_aquifolium",
-    "description_translated": true,
-    "korean_name": "유럽호랑가시나무",
-    "habitat": "유럽 서부와 남부, 아프리카 북서부, 아시아 남서부에 자생합니다.",
-    "usage": "관상수나 생울타리로 심습니다.",
-    "care": "여러 종류의 흙에서 자라지만 물이 고이는 곳은 피합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1376851178"
-  },
   "Hollyhock": {
+    "flower_language_story": {
+      "summary": "접시꽃은 키가 크게 자라고 높은 줄기에 눈에 띄는 꽃을 피웁니다. 뒤몽은 다른 꽃 위로 높이 솟는 모습이 자신을 드러내려는 사람을 떠올리게 한다며 ‘야망’이라는 꽃말을 설명했습니다.",
+      "source_title": "The Floral Offering (1853) · PDF 106쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n105/mode/1up"
+    },
     "korean_name": "접시꽃",
     "scientific_name": "Alcea rosea",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q27682",
@@ -558,6 +604,11 @@
     "public_data_no": "214"
   },
   "Honeysuckle": {
+    "flower_language_story": {
+      "summary": "1843년판 꽃말 책은 인동이 부드러운 줄기로 오래된 나무의 거친 줄기를 감싸는 모습을 묘사합니다. 그 모습에서 누군가에게 정성껏 다가가 마음을 나누는 모습을 읽어 ‘헌신적인 애정’과 연결했습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · PDF 119쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/n118/mode/1up"
+    },
     "korean_name": "인동속",
     "scientific_name": "Lonicera",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156047",
@@ -570,6 +621,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1383988916"
   },
   "Hyacinth": {
+    "flower_language_story": {
+      "summary": "그리스 신화에서 히아킨토스는 아폴론과 원반 던지기를 하다가 숨지고, 아폴론은 그를 꽃으로 바꾸었다고 전해집니다. 1843년 꽃말 사전은 이 이야기 속 원반 경기를 히아신스의 ‘놀이’라는 꽃말과 연결합니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 276쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/276/mode/1up"
+    },
     "scientific_name": "Hyacinthus orientalis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157428",
     "description": "히아신스(Hyacinthus orientalis)는 비짜루과에 속하는 꽃식물입니다. 튀르키예 남부부터 시리아, 레바논, 이스라엘 북부에 이르는 서아시아 지역이 원산지입니다. 16세기에 유럽에 전해졌으며 지금은 널리 재배됩니다.",
@@ -583,6 +639,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380685213"
   },
   "Hyssop": {
+    "flower_language_story": {
+      "summary": "중세 라틴어권 유럽에서는 성서의 정화 의식에 등장하는 식물을 오늘날의 히솝으로 해석했습니다. 이런 해석 속에서 히솝은 정결을 떠올리게 하는 식물이 됐습니다. 성서 속 식물이 실제로 어느 종을 가리켰는지는 학계에 이견이 있습니다.",
+      "source_title": "Church History · 중세 유럽의 히솝과 정화 의식",
+      "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A6EF97A2B98F91A2962356526648158F/S0009640722002153a.pdf/an-herb-for-speaking-to-the-dead-the-liturgical-and-magical-life-of-hyssop-in-the-latin-middle-ages.pdf#page=5"
+    },
     "scientific_name": "Hyssopus officinalis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q137931",
     "description": "히솝(Hyssopus officinalis)은 꿀풀과에 속하는 관목으로, 유럽 남부, 중동, 카스피해 주변에 자생합니다. 전통적으로 약초로 이용되어 왔습니다.",
@@ -593,6 +654,11 @@
     "habitat": "유럽 남부, 중동, 카스피해 주변에 자생합니다."
   },
   "Iris": {
+    "flower_language_story": {
+      "summary": "1843년 꽃말 사전은 붓꽃의 다채로운 색에서 무지개를 떠올리고, 신들의 전령인 그리스 신화 속 이리스의 이름을 연결합니다. 무지개와 전령의 이미지가 붓꽃의 ‘소식’이라는 꽃말을 설명합니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 287쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/287/mode/1up"
+    },
     "korean_name": "붓꽃속",
     "scientific_name": "Iris",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156901",
@@ -603,19 +669,12 @@
     "habitat": "주로 북반구 온대에 분포합니다. 종에 따라 초원, 숲, 습지, 하천 주변이나 바위가 많은 산지에서 자랍니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380014679"
   },
-  "Ivy": {
-    "korean_name": "아이비",
-    "scientific_name": "Hedera helix",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q26354",
-    "description": "아이비(학명: Hedera helix, 영어: common ivy, English ivy, European ivy, ivy)는 두릅나무과에 속하는 속씨 식물의 종이다. 양담쟁이, 상록담쟁이 등으로도 불린다. 유럽 대부분의 지역과 서아시아에 자생한다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%EB%B9%84",
-    "habitat": "유럽 대부분과 서아시아에 자생합니다.",
-    "usage": "벽면을 덮거나 상록 잎을 감상하기 위해 심습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1384823476",
-    "care": "벽에 붙어 자라는 잔뿌리가 모르타르 틈새를 손상시킬 수 있으므로 벽면에 기를 때는 퍼지는 범위를 관리합니다."
-  },
   "Jasmine": {
+    "flower_language_story": {
+      "summary": "뒤몽은 자스민이 가느다란 가지로 정원의 구조물을 부드럽게 감싸고, 작은 꽃을 피워 주변에 향기를 더한다고 썼습니다. 이런 모습이 주변 사람을 편안하게 하는 성품을 떠올리게 해 ‘상냥함’의 상징이 됐다는 해석입니다.",
+      "source_title": "The Floral Offering (1853) · PDF 121쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n120/mode/1up"
+    },
     "korean_name": "자스미눔 오피시날레",
     "scientific_name": "Jasminum officinale",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q515610",
@@ -627,6 +686,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1355314363"
   },
   "Lady’s Slipper": {
+    "flower_language_story": {
+      "summary": "뒤몽은 복주머니란류의 꽃마다 빛깔이 달라 어느 옷을 입을지 망설이는 모습처럼 보인다고 설명했습니다. 그렇게 고르기 어려울 만큼 여러 빛깔을 꽃에 담고 있다는 비유에서 ‘변덕스러운 아름다움’을 읽었습니다.",
+      "source_title": "Henrietta Dumont · The Floral Offering (1853) · 인쇄본 160쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo"
+    },
     "korean_name": "복주머니란아과",
     "scientific_name": "Cypripedioideae",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q132226",
@@ -637,6 +701,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1370017084"
   },
   "Larkspur": {
+    "flower_language_story": {
+      "summary": "제비고깔의 길쭉한 꿀주머니는 보는 사람에 따라 종달새의 발톱, 기사의 박차, 돌고래를 닮아 보였습니다. 뒤몽은 이처럼 여러 모습을 연상시키는 꽃 모양을 ‘상상의 비상’이라는 꽃말과 연결했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 164쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "제비고깔속",
     "scientific_name": "Delphinium",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q160107",
@@ -648,19 +717,12 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386246936",
     "care": "키가 큰 원예 품종은 여름 화단 뒤쪽에 심어 높이 차를 두는 데 쓰입니다."
   },
-  "Lemon balm": {
-    "korean_name": "레몬밤",
-    "scientific_name": "Melissa officinalis",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q148396",
-    "description": "레몬밤(영어: lemon balm, 학명: Melissa officinalis 멜리사 오피키날리스)은 꿀풀과의 여러해살이풀이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%A0%88%EB%AA%AC%EB%B0%A4",
-    "usage": "잎을 차나 음식의 향을 내는 데 씁니다.",
-    "care": "씨앗이 싹을 틔우려면 빛이 필요합니다. 비옥하고 촉촉한 흙을 좋아하며 포기가 활발하게 퍼집니다.",
-    "habitat": "유럽 중남부, 지중해 연안, 중앙아시아와 이란 등에 자생합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375912388"
-  },
   "Lilac": {
+    "flower_language_story": {
+      "summary": "뒤몽은 라일락의 여린 빛깔과 싱그러운 잎, 무성하지만 오래 가지 않는 꽃송이에서 젊은 날의 감정을 떠올렸습니다. 그 짧고 싱그러운 아름다움을 ‘첫사랑의 설렘’에 빗댔습니다.",
+      "source_title": "The Floral Offering (1853) · PDF 54쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n53/mode/1up"
+    },
     "korean_name": "라일락",
     "scientific_name": "Syringa vulgaris",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q6565319",
@@ -675,6 +737,11 @@
     "public_data_no": "95"
   },
   "Calla Lily": {
+    "flower_language_story": {
+      "summary": "아일랜드에서는 1926년부터 흰 칼라 모양의 배지를 만들어 1916년 부활절 봉기에서 숨진 사람들을 기렸습니다. 이곳에서 칼라는 특정 역사적 사건과 희생자를 기억하는 추모의 상징이 됐습니다.",
+      "source_title": "영문 위키백과 · Easter Lily (badge)",
+      "source_url": "https://en.wikipedia.org/wiki/Easter_Lily_(badge)"
+    },
     "scientific_name": "Zantedeschia aethiopica",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q1945905",
     "description": "칼라(Zantedeschia aethiopica)는 천남성과에 속하는 꽃식물입니다. 레소토, 남아프리카공화국, 에스와티니 등 아프리카 남부가 원산지입니다.",
@@ -686,6 +753,11 @@
     "public_data_no": "317"
   },
   "Day Lily": {
+    "flower_language_story": {
+      "summary": "고려의 문인 이곡은 봄날 지은 시에서 원추리가 심긴 북당의 봄볕을 그리워했습니다. 한국고전번역원의 주석은 북당이 어머니의 거처를 뜻하며, 이 대목이 《시경》의 원추리 고사를 빌려 어머니를 보고 싶다는 마음을 전한 것이라고 풀이합니다.",
+      "source_title": "한국고전종합DB · 가정집 제15권 · 경진년 봄날에 느낀 바가 있어서",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_0014A_0160_010_0330"
+    },
     "korean_name": "원추리속",
     "scientific_name": "Hemerocallis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156275",
@@ -700,6 +772,11 @@
     "public_data_no": "192"
   },
   "Lily-of-the-valley": {
+    "flower_language_story": {
+      "summary": "뒤몽은 은방울꽃의 하얀 종 모양 꽃과 여린 생김새에서 꾸밈없는 사람의 태도를 떠올렸습니다. 이 비유에서 은방울꽃은 ‘겸손’을 뜻했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 58쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "은방울꽃",
     "scientific_name": "Convallaria majalis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q101711",
@@ -726,6 +803,11 @@
     "public_data_no": "233"
   },
   "Magnolia": {
+    "flower_language_story": {
+      "summary": "잉그램은 목련의 ‘장엄함’을 소개하며 유럽에 들여온 태산목이 수십 년 뒤 큰 꽃을 피우자 사람들의 이목을 끈 일화를 전합니다. 숲에 퍼지는 향기와 큼직한 꽃송이가 그가 목련에서 읽은 장엄한 인상을 보여 줍니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 142쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n141/mode/1up"
+    },
     "korean_name": "목련속",
     "scientific_name": "Magnolia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157017",
@@ -749,30 +831,12 @@
     "habitat": "멕시코 중·남부를 비롯한 라틴아메리카 여러 지역이 원산지입니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1381029717"
   },
-  "Marjoram": {
-    "korean_name": "마조람",
-    "scientific_name": "Origanum majorana",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q22694",
-    "description": "마조람(영어: marjoram 마저럼; 학명: Origanum majorana 오리가눔 마요라나)은 꿀풀과의 여러해살이풀이다. 힌디어에서는 마루바카(Maruvaka), 마루타카(Marutaka), 파니약(Phanijjak), 프라스투푸스파(Prasthupushpa), 사미란(Samiran), 쿨사우라바(Kulsaurabha), 간담파트라(Gandhampatra), 캇파트라(Khatpatra) 등의 이명을 가지고 산스크리트어에서는 바로타(वरोट)라는 이명을 가진다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%A1%B0%EB%9E%8C",
-    "usage": "향이 나는 생잎이나 말린 잎을 수프, 채소와 고기 요리의 양념으로 씁니다.",
-    "care": "추위에 민감한 여러해살이풀입니다. 퍼지는 범위를 제한하려면 화분에 기를 수 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385953397"
-  },
-  "Mint": {
-    "korean_name": "박하속",
-    "scientific_name": "Mentha",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q47859",
-    "description": "박하속(Mentha 멘타)은 꿀풀과의 식물 속이다. 박하속의 많은 식물이 민트(mint)라 불린다. 종은 명확하지는 않지만 그 수는 13개에서 18개로 추산된다. 종들 일부 간의 잡종은 자연스럽게 발생한다. 수많은 재배종뿐 아니라 여러 잡종이 알려져 있다. 이 속은 유럽, 아프리카, 아시아, 오스트레일리아, 북아메리카에 널리 분포한다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%B0%95%ED%95%98%EC%86%8D",
-    "habitat": "박하속 식물은 유럽, 아시아, 아프리카, 북아메리카, 오스트레일리아에 분포합니다.",
-    "usage": "생잎과 말린 잎을 차나 음식의 향을 내는 데 씁니다.",
-    "care": "촉촉하고 서늘한 반그늘을 좋아하는 종류가 많습니다. 땅 위로 뻗는 줄기로 쉽게 퍼지므로 화분을 사용하면 관리하기 쉽습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387596484"
-  },
   "Morning glory": {
+    "flower_language_story": {
+      "summary": "필립스의 꽃말 책에서는 둥근잎나팔꽃을 마음을 받아줄 수 없는 구혼자에게 건네는 꽃으로 소개합니다. 이미 마음을 정했다는 사실을 꽃으로 전해 상대의 기대를 접게 한다는 뜻에서 ‘꺼진 희망’과 연결했습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 136쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/136/mode/1up"
+    },
     "scientific_name": "Ipomoea purpurea",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q1630964",
     "description": "둥근잎나팔꽃(Ipomoea purpurea)은 나팔꽃속 식물입니다. 멕시코와 중앙아메리카가 원산지이며, 여러 나라의 따뜻한 온대와 아열대 지역에 퍼져 야생에서도 자랍니다.",
@@ -786,6 +850,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1379606473"
   },
   "Myrtle": {
+    "flower_language_story": {
+      "summary": "뒤몽은 은매화가 로마의 사랑의 여신 베누스에게 바쳐졌으며, 여신의 신전 주변에도 은매화가 자랐다고 전합니다. 베누스에 얽힌 이 전통을 통해 은매화가 ‘사랑’과 연결된 배경을 보여 줍니다.",
+      "source_title": "The Floral Offering (1853) · PDF 66쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n65/mode/1up"
+    },
     "korean_name": "은매화",
     "scientific_name": "Myrtus communis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q6122027",
@@ -798,6 +867,11 @@
     "usage": "정원에 관상용으로 심습니다. 사르데냐 등에서는 열매를 미르토라는 술의 향료로 사용합니다."
   },
   "Nasturtium": {
+    "flower_language_story": {
+      "summary": "뒤몽은 한련화의 선명한 황금빛 꽃에서 조국을 아끼는 뜨거운 마음을 떠올렸습니다. 밝게 빛나는 꽃색을 그 열정에 빗대어 ‘애국심’이라는 뜻을 설명했습니다.",
+      "source_title": "Henrietta Dumont · The Floral Offering (1853) · 인쇄본 168쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo"
+    },
     "korean_name": "한련",
     "scientific_name": "Tropaeolum majus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156288",
@@ -806,28 +880,17 @@
     "description_source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%A0%A8",
     "public_data_no": "117"
   },
-  "Oak": {
-    "korean_name": "참나무속",
-    "scientific_name": "Quercus",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q12004",
-    "description": "참나무속(Quercus)은 식물, 특별히 상수리나무(Quercus acutissima)를 가리키기도 한다. 4 ~ 5월에 꽃이 피고 가을에 도토리가 열린다. 나무는 단단하고 유럽에서는 술통, 한국에서는 숯을 만드는 데에 쓰였다. 곤충들에게도 참나무는 유용한 식물이어서 참나무산누에나방은 애벌레 시기에 상수리나무나 참나무의 잎을 먹고 자라며, 담색긴꼬리부전나비는 애벌레 때에 떡갈나무 잎을 먹고 자란다. 바구미 중에도 참나무의 열매인 도토리를 먹이식물로 하는 종류가 있다. 장수풍뎅이와 사슴벌레류, 졸참나무하늘소, 꽃무지 종류들에게 참나무 목재는 애벌레의 먹이로서 중요하다. 500여종이 있으며.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%B0%B8%EB%82%98%EB%AC%B4%EC%86%8D",
-    "habitat": "북반구에 자생하며 아메리카, 아시아, 유럽과 북아프리카에서 볼 수 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386921759"
-  },
-  "Oregano": {
-    "korean_name": "오레가노",
-    "scientific_name": "Origanum vulgare",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q134283",
-    "description": "오레가노(영어: oregano)는 꿀풀과 오레가노속에 속하는 여러해살이풀이다. 학명은 칼 폰 린네가 이름 붙인 Origanum vulgare이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%A0%88%EA%B0%80%EB%85%B8",
-    "usage": "생잎이나 말린 잎을 요리의 향신료로 씁니다.",
-    "care": "봄에 햇볕이 충분한 곳에 심습니다. 비교적 건조한 흙을 좋아합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1387896742"
-  },
   "Pansy": {
+    "flower_language_story": {
+      "summary": "팬지의 영어 이름 pansy는 프랑스어로 ‘생각’을 뜻하는 pensée에서 왔습니다. 이 말의 연관성 때문에 팬지는 ‘나를 생각해 주세요’라는 뜻을 품게 됐습니다. 셰익스피어의 《햄릿》에서도 오필리아는 팬지를 생각에 빗댑니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 37쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779",
+      "related_example": {
+        "summary": "1555년 무렵 프랑스에서 연인에게 선물한 필사본 낱장에는 두 사람의 초상 주위로 팬지와 데이지가 그려져 있습니다. 팬지가 연인에게 마음을 전하는 그림에 등장한 사례입니다.",
+        "source_title": "The Morgan Library & Museum · Lovers’ Pledge",
+        "source_url": "https://www.themorgan.org/manuscript/419965"
+      }
+    },
     "taxonomy_source": "https://plants.ces.ncsu.edu/plants/viola-x-wittrockiana/common-name/pansy/",
     "description": "팬지는 제비꽃과의 원예 교잡종입니다. 꽃잎이 겹쳐 피며, 품종에 따라 가운데 눈이나 얼굴처럼 보이는 무늬가 생깁니다.",
     "description_lang": "ko",
@@ -838,29 +901,12 @@
     "usage": "다양한 색과 무늬의 꽃을 감상하는 원예 식물로 기릅니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1383606457"
   },
-  "Parsley": {
-    "korean_name": "파슬리",
-    "scientific_name": "Petroselinum crispum",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q25284",
-    "description": "파슬리(영어: parsley)는 녹색을 띠는 2년생 허브이자 식재료이다. 중동과 유럽, 미국 요리에서 많이 볼 수 있다. 요즘에 파슬리는 향신료로 알려져 있지만 차(파슬리차)로도 활용할 정도로 예전에는 용도가 다양했다. 고대 그리스에서는 싸움의 승자에게 주는 관을 만드는 데 쓰기도 했고, 무덤을 장식하는 다발로 쓰기도 기원전 3C경에 그리스인들이 작성한 향신료 목록에 파슬리가 올라와 있는데, 말들의 병을 치유하기 위해 파슬 기를 먹였다는 거루도 남아 있다. 로마인들은 파슬리를 밤향제와 기분전환용으로 사용했다. 파슬리에는 비타민A와 C가 풍부하게 함유되어 있고 철, 칼슘, 마그네슘도 있다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%8A%AC%EB%A6%AC",
-    "usage": "주로 향신료나 요리의 고명으로 쓰입니다.",
-    "care": "햇볕이 드는 곳과 촉촉하되 물이 잘 빠지는 흙을 좋아합니다. 씨앗의 발아에는 여러 주가 걸릴 수 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380990209"
-  },
-  "Pine": {
-    "korean_name": "소나무속",
-    "scientific_name": "Pinus",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q12024",
-    "description": "소나무속은 소나무과의 속이다. 속명 피누스(Pinus)는 산에서 나는 나무라는 뜻의 켈트어 ‘Pin’에서 유래되었다고 한다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%86%8C%EB%82%98%EB%AC%B4%EC%86%8D",
-    "usage": "관상수로 공원과 정원에 심으며, 작은 공간에는 왜성 품종을 사용하기도 합니다.",
-    "habitat": "북반구에 자생하며 특히 북아메리카에 종이 많습니다. 아시아와 유럽에도 분포합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386751737"
-  },
   "Poppy": {
+    "flower_language_story": {
+      "summary": "1843년 꽃말 사전은 잠을 슬픔을 달래 주는 존재로 여긴 옛사람들이 잠의 상징에 양귀비 화환을 씌웠다고 설명합니다. 양귀비가 ‘위로’를 뜻하게 된 배경으로 이 이미지를 소개합니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · 267쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/267/mode/1up"
+    },
     "korean_name": "개양귀비",
     "scientific_name": "Papaver rhoeas",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q130201",
@@ -872,6 +918,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375086318"
   },
   "Rhododendron": {
+    "flower_language_story": {
+      "summary": "필립스는 진달래속 식물 가운데 꿀에 독성이 있을 수 있는 종류를 보고 ‘위험’이라는 뜻을 읽었습니다. 눈길을 끄는 보라색 꽃 뒤에 위험이 숨어 있다는 비유입니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 106쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/106/mode/1up"
+    },
     "korean_name": "진달래속",
     "scientific_name": "Rhododendron",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q189393",
@@ -884,6 +935,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385472479"
   },
   "Rosemary": {
+    "flower_language_story": {
+      "summary": "장례에서 로즈메리를 쓰거나 무덤가에 심는 영국의 풍습이 있었습니다. 뒤몽은 이런 풍습을 기록하고, 셰익스피어가 겨울에도 피는 로즈메리를 ‘기억’의 상징으로 삼았다고 설명합니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 120쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "korean_name": "로즈메리",
     "scientific_name": "Salvia rosmarinus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q102240169",
@@ -895,31 +951,12 @@
     "care": "건조에 비교적 강하며 정원이나 화분에서 기를 수 있습니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1388091849"
   },
-  "Rue": {
-    "korean_name": "운향",
-    "scientific_name": "Ruta graveolens",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q25062",
-    "description": "운향(芸香)은 운향과의 상록 작은떨기나무이다. 일본어인 \"헨루다(ヘンルーダ)\"는 화란어(네덜란드어)인 wijnruit([ˈʋɛinrœyt])에서 유래되었다. \"루\"(rue) 혹은 \"코먼 루\"(common rue)로도 불린다. 학명은 Ruta graveolens. 지중해 연안 지방이 원산지이고 나무 높이는 50cm에서 1m 정도이다. 그 잎은 청회색을 띤 것과 노란 빛이 짙은 것, 점박이 잎을 갖는 것 등이 있는데 마주나기로 두번 깃꼴 겹잎이고 초피나무를 좀 달게 한 듯한 냄새가 있다. 둥긋함을 뗘 미끈한 잎이 레이스모양으로 우거져서 \"우아한 허브\"로 불리다. 그 꽃은 여름꽃이며 노란 4.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%9A%B4%ED%96%A5",
-    "habitat": "지중해 연안이 원산지입니다.",
-    "usage": "푸른빛이 도는 잎을 감상하기 위해 관상용으로 심습니다.",
-    "care": "더위와 건조한 흙을 비교적 잘 견딥니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1376465982"
-  },
-  "Sage": {
-    "korean_name": "세이지",
-    "scientific_name": "Salvia officinalis",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q1111359",
-    "description": "세이지(영어: sage)는 꿀풀과에 속한 여러해살이풀이다. 지중해 원산이며, 향신료·약초 및 관상용으로 재배해 왔다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9D%B4%EC%A7%80",
-    "usage": "향신료와 관상용으로 재배됩니다.",
-    "habitat": "지중해 지역이 원산지입니다.",
-    "care": "햇볕이 잘 들고 배수가 좋은 곳에 심습니다. 겨울에 흙이 차고 습하면 생육에 불리합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385869857"
-  },
   "Salvia": {
+    "flower_language_story": {
+      "summary": "배암차즈기속에는 오래전부터 약초로 쓰인 세이지가 있습니다. 일본 꽃말 자료는 이러한 쓰임과 영어 sage가 ‘현자’를 가리키기도 한다는 점을 ‘지혜’라는 꽃말과 연결해 소개합니다.",
+      "source_title": "花言葉.net · 살비아 꽃말",
+      "source_url": "https://hanakotoba.net/salvia/"
+    },
     "korean_name": "배암차즈기속",
     "scientific_name": "Salvia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157151",
@@ -931,19 +968,12 @@
     "usage": "종에 따라 꽃이나 잎을 감상하는 관상용으로 기르며, 일부 종은 향신료로 재배합니다.",
     "care": "종마다 다르지만, 햇볕이 들거나 반그늘인 곳을 선호하는 종류가 많습니다."
   },
-  "Savory": {
-    "korean_name": "세이버리속",
-    "scientific_name": "Satureja",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q22858",
-    "description": "세이보리속(영어: savoury 세이버리, 학명: Satureja 사투레야)은 꿀풀과의 한해살이풀과 여러해살이풀, 아관목 등으로 이루어진 속이다. 세이보리와 겨울세이보리를 비롯해 \"세이보리\"로 불리는 몇몇 종은 다양한 음식에서 허브로 쓰인다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9D%B4%EB%B3%B4%EB%A6%AC%EC%86%8D",
-    "usage": "서머 세이버리와 윈터 세이버리의 잎을 음식의 향을 내는 데 씁니다.",
-    "care": "햇볕이 들고 물이 잘 빠지는 흙에서 기릅니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375452297",
-    "habitat": "세이버리속의 종은 유라시아가 원산지이며, 일부는 재배 지역에서 야생으로 퍼져 자랍니다."
-  },
   "Snapdragon": {
+    "flower_language_story": {
+      "summary": "금어초의 꽃은 옆을 누르면 입처럼 벌어졌다가 다시 닫힙니다. 1843년판 꽃말 사전은 정원에서는 이 식물이 심은 자리보다 멀리 퍼지기도 한다고 덧붙이며, 그 모습을 ‘주제넘음’에 빗댔습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · PDF 317쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/n316/mode/1up"
+    },
     "korean_name": "금어초",
     "scientific_name": "Antirrhinum majus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q156843",
@@ -954,43 +984,12 @@
     "habitat": "북아프리카와 유럽 남부가 원산지입니다.",
     "public_data_no": "122"
   },
-  "Sorrel": {
-    "korean_name": "수영",
-    "scientific_name": "Rumex acetosa",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q26297",
-    "description": "수영(학명: Rumex acetosa)은 마디풀과의 여러해살이풀이다. 줄기는 곧게 선다. 잎은 어긋나며, 긴 타원형으로 아랫부분은 화살촉 모양이다. 뿌리잎은 뭉쳐나며 잎자루가 길다. 암수딴그루로서, 꽃은 5~6월경에 녹색이나 엷은 홍색으로 피는데, 원뿔 모양의 이삭을 이루면서 가지 끝에 달린다. 수꽃은 6개의 꽃덮이조각을 가지며, 6개의 늘어진 황색 수술을 가지는데, 이것은 바람이 불면 꽃가루가 날리는 풍매화이다. 암꽃에도 6개의 꽃덮이조각이 있는데, 바깥쪽 3개는 밖으로 휘고 안쪽 3개는 꽃이 진 뒤에 날개 모양으로 커져서 열매를 싼다. 암술머리는 홍자색으로 가늘게 갈라져서 날아온 꽃가루를.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%88%98%EC%98%81_(%EC%8B%9D%EB%AC%BC)",
-    "usage": "어린잎을 요리의 재료로 씁니다.",
-    "habitat": "유럽과 중앙아시아 일부의 초원에 자생합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375079742"
-  },
-  "Southernwood": {
-    "scientific_name": "Artemisia abrotanum",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q157976",
-    "description": "서던우드(Artemisia abrotanum)는 국화과 쑥속에 속하는 꽃식물입니다. 유라시아와 아프리카가 원산지이며, 북아메리카 일부 지역에도 퍼져 자랍니다.",
-    "description_lang": "ko",
-    "description_source": "https://en.wikipedia.org/wiki/Artemisia_abrotanum",
-    "description_translated": true,
-    "korean_name": "서던우드",
-    "habitat": "유라시아와 아프리카가 원산지이며 북아메리카 일부에도 정착했습니다.",
-    "usage": "가지에서 양모 염색에 쓰는 노란 염료를 얻기도 합니다.",
-    "care": "강풍을 피할 수 있는 양지에 심습니다. 물이 잘 빠지는 약산성 흙을 좋아합니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1380633208"
-  },
-  "Spearmint": {
-    "korean_name": "스피어민트",
-    "scientific_name": "Mentha spicata",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q160114",
-    "description": "스피어민트(spearmint, Mentha spicata, Mentha viridis)는 박하속(민트)에 속하는 종의 하나로, 유럽과 아시아의 수많은 지역(중동, 히말라야, 중국 등)에 자생하며 아프리카 북서부, 북아메리카, 남아메리카, 다양한 해안섬의 일부 지역에서도 볼 수 있다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%94%BC%EC%96%B4%EB%AF%BC%ED%8A%B8",
-    "habitat": "유럽과 아시아의 여러 지역에 자생하며 다른 대륙에도 퍼져 자랍니다.",
-    "usage": "생잎이나 말린 잎을 향을 내는 데 씁니다.",
-    "care": "온대에서 잘 자라며 땅속줄기로 넓게 퍼집니다. 번지는 범위를 제한하려면 화분에 기릅니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1375239769"
-  },
   "Speedwell": {
+    "flower_language_story": {
+      "summary": "잉그램은 독일에서 푸른 스피드웰을 무덤에 심어 떠난 이를 기억했다고 전합니다. 살아 있는 사람에게도 한결같은 마음을 전하는 꽃으로 읽었으며, 이 문맥에서 스피드웰은 ‘신의’를 뜻합니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 285쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n284/mode/1up"
+    },
     "korean_name": "개불알풀속",
     "scientific_name": "Veronica",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q7216874",
@@ -1001,6 +1000,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385801777"
   },
   "Sunflower, dwarf": {
+    "flower_language_story": {
+      "summary": "어린 해바라기는 낮 동안 해가 움직이는 방향을 따라 몸을 돌립니다. 이 모습에서 해바라기라는 종에 ‘당신만 바라봅니다’라는 꽃말이 붙었다고 전합니다. 왜성 해바라기도 같은 종의 원예형입니다.",
+      "source_title": "花しるべ · 해바라기 꽃말",
+      "source_url": "https://hanashirube.jp/flower/sunflower/"
+    },
     "korean_name": "왜성 해바라기",
     "scientific_name": "Helianthus annuus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q171497",
@@ -1013,6 +1017,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386914542"
   },
   "Sunflower, tall": {
+    "flower_language_story": {
+      "summary": "어린 해바라기가 해를 따라 움직이는 모습은 ‘당신만 바라봅니다’라는 뜻으로 이어졌다고 합니다. 꽃이 활짝 핀 뒤에는 대개 동쪽을 향한 채 자리를 잡습니다.",
+      "source_title": "花しるべ · 해바라기 꽃말",
+      "source_url": "https://hanashirube.jp/flower/sunflower/"
+    },
     "korean_name": "키 큰 해바라기",
     "scientific_name": "Helianthus annuus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q171497",
@@ -1025,6 +1034,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386914542"
   },
   "Sweet pea": {
+    "flower_language_story": {
+      "summary": "펠프스의 1852년 꽃말 목록에서 스위트피는 떠나려는 사람에게 벌써 가야 하는지 묻는 뜻을 전합니다. 꽃 이름 하나로 짧은 질문을 건넬 수 있었던 19세기 미국 꽃말의 사례입니다.",
+      "source_title": "뉴욕식물원 도서관 · 꽃말 색인",
+      "source_url": "https://libguides.nybg.org/c.php?g=655076&p=4597819"
+    },
     "korean_name": "스위트피",
     "scientific_name": "Lathyrus odoratus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q163944",
@@ -1034,6 +1048,11 @@
     "public_data_no": "41"
   },
   "Sweet William": {
+    "flower_language_story": {
+      "summary": "영국 캐서린 왕세자빈의 결혼식 부케는 꽃마다 전하는 뜻을 고려해 꾸몄습니다. RHS에 따르면 그중 수염패랭이꽃은 용맹함과 예의를 겸한 기사도적 태도인 ‘갤런트리’를 뜻했습니다. 빅토리아 시대의 꽃말이 현대 결혼식에 다시 쓰인 사례입니다.",
+      "source_title": "RHS · The Language of Flowers – a Lover’s Code",
+      "source_url": "https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/the-language-of-flowers"
+    },
     "scientific_name": "Dianthus barbatus",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q161745",
     "description": "수염패랭이꽃(Dianthus barbatus)은 유럽 남부와 아시아 일부 지역에 자생하는 석죽과 식물입니다. 두해살이풀이거나 수명이 짧은 여러해살이풀로, 작은 꽃이 촘촘히 모여 피어 관상용으로 널리 심습니다.",
@@ -1045,6 +1064,11 @@
     "habitat": "유럽 남부와 아시아 일부 지역에 자생합니다."
   },
   "Sweet woodruff": {
+    "flower_language_story": {
+      "summary": "독일에서는 스위트 우드러프 꽃의 향을 어린 리슬링 와인에 더해 ‘5월의 와인’이라는 뜻의 마이바인을 만드는 풍습이 있습니다.",
+      "source_title": "위스콘신대학교 원예 확장 서비스 · 스위트 우드러프",
+      "source_url": "https://hort.extension.wisc.edu/articles/sweet-woodruff-galium-odorata/"
+    },
     "scientific_name": "Galium odoratum",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q161090",
     "description": "스위트 우드러프(Galium odoratum)는 유럽의 넓은 지역에 자생하는 꼭두서니과의 여러해살이풀입니다. 꽃과 달콤한 향이 나는 잎을 즐기기 위해 널리 기릅니다.",
@@ -1058,6 +1082,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1374671823"
   },
   "Tansy": {
+    "flower_language_story": {
+      "summary": "필립스가 살던 시대에는 탠지가 전염을 막는다고 믿는 사람들이 있었습니다. 필립스는 그 당시의 믿음을 근거로 탠지를 ‘저항’의 상징으로 삼았습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 267쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/267/mode/1up"
+    },
     "korean_name": "탠지",
     "scientific_name": "Tanacetum vulgare",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q27079",
@@ -1068,18 +1097,12 @@
     "habitat": "유럽을 중심으로 유라시아의 여러 지역에 자생합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1367797177"
   },
-  "Tarragon": {
-    "korean_name": "타라곤",
-    "scientific_name": "Artemisia dracunculus",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q155814",
-    "description": "타라곤(영어: tarragon 태러건, 학명: Artemisia dracunculus 아르테미시아 드라쿤쿨루스)은 국화과의 여러해살이풀이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%ED%83%80%EB%9D%BC%EA%B3%A4",
-    "usage": "잎을 요리의 향신료로 씁니다.",
-    "care": "프렌치 타라곤은 씨앗이 잘 맺히지 않아 뿌리를 나누어 번식합니다. 러시안 타라곤은 씨로 기를 수 있습니다.",
-    "details_source": "https://en.wikipedia.org/w/index.php?oldid=1379153146"
-  },
   "Thyme": {
+    "flower_language_story": {
+      "summary": "백리향 꽃 주위에 벌과 나비가 끊임없이 모여드는 모습에서 뒤몽은 분주하게 움직이는 생명력을 보았습니다. 이 모습에서 백리향에 ‘활동’이라는 뜻을 붙였습니다.",
+      "source_title": "The Floral Offering (1853) · PDF 104쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n103/mode/1up"
+    },
     "korean_name": "백리향",
     "taxonomy_source": "https://powo.science.kew.org/taxon/461765-1",
     "description": "백리향(百里香) 또는 타임(영어: thyme)은 꿀풀과 백리향속(Thymus)에 속하는 허브를 일컫는다. 서양에서는 주로 타임(T. vulgaris)이 허브로 사용되며, 한국에서는 백리향(T. quinquecostatus)과 섬백리향(T. japonicus)을 약재나 요리에 쓰거나 차로 마신다.",
@@ -1092,6 +1115,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386524232"
   },
   "Valerian": {
+    "flower_language_story": {
+      "summary": "시카고 역사박물관이 공개한 옛 꽃말 문헌에서는 발레리안에 ‘남에게 잘 맞춰 주는 성품’이라는 뜻을 부여했습니다. 꽃을 사람의 성격을 표현하는 데 쓴 사례입니다.",
+      "source_title": "시카고 역사박물관 소장 꽃말 문헌",
+      "source_url": "https://www.chicagohistory.org/app/uploads/2024/05/The-Language-of-Flowers-A.Lange_.pdf#page=15"
+    },
     "korean_name": "설령쥐오줌풀",
     "scientific_name": "Valeriana officinalis",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q157819",
@@ -1102,6 +1130,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1385696817"
   },
   "Violet": {
+    "flower_language_story": {
+      "summary": "뒤몽은 제비꽃의 소박한 아름다움과 눈에 잘 띄지 않는 곳에 피는 모습이, 자신을 드러내지 않는 사람의 참된 가치를 떠올리게 한다고 설명했습니다. 이렇게 제비꽃을 ‘겸손한 아름다움’의 상징으로 읽었습니다.",
+      "source_title": "The Floral Offering (1853) · PDF 39쪽",
+      "source_url": "https://archive.org/details/floralofferingto00dumo/page/n38/mode/1up"
+    },
     "korean_name": "제비꽃속",
     "scientific_name": "Viola",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q146095",
@@ -1112,6 +1145,11 @@
     "public_data_no": "72"
   },
   "Wallflower": {
+    "flower_language_story": {
+      "summary": "월플라워는 오래된 성벽이나 무너진 건물의 돌 틈에서도 꽃을 피웁니다. 19세기 원예서에서는 폐허에 뿌리내리는 이 모습을 역경 속에서도 마음을 지키는 모습에 빗대어 ‘어려움 속에서도 변치 않는 마음’이라는 꽃말을 설명했습니다.",
+      "source_title": "Flowers and Flower-Gardens · The Wall-Flower",
+      "source_url": "https://www.gutenberg.org/ebooks/12286"
+    },
     "scientific_name": "Erysimum × cheiri",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q159370",
     "description": "월플라워(Erysimum cheiri)는 그리스가 원산지인 배추과 식물입니다. 관상용으로 널리 기르며 원산지 밖 여러 지역에도 퍼져 자랍니다. 교잡종으로 분류할 때는 학명을 Erysimum × cheiri로 표기합니다.",
@@ -1124,16 +1162,12 @@
     "care": "두해살이로 기르는 경우가 많으며, 한 해에 씨를 뿌려 다음 해 봄에 꽃을 감상합니다.",
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1354839332"
   },
-  "Willow": {
-    "korean_name": "버드나무속",
-    "scientific_name": "Salix",
-    "taxonomy_source": "https://www.wikidata.org/wiki/Q36050",
-    "description": "버드나무속은 말피기목 버드나무과의 한 속이다. 전 세계적으로 3500여 종의 식물이 속해 있다. 모식종은 흰버들(Salix alba)이다.",
-    "description_lang": "ko",
-    "description_source": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%93%9C%EB%82%98%EB%AC%B4%EC%86%8D",
-    "public_data_no": "64"
-  },
   "Yarrow": {
+    "flower_language_story": {
+      "summary": "서양톱풀은 오래전 상처에서 피를 멎게 하는 데 쓰였다는 기록이 있어 군인의 풀이라는 이름으로도 불렸습니다. 전장에서 다친 사람과 연결된 이 역사는 서양톱풀이 전쟁과 치유를 함께 상징하는 배경입니다.",
+      "source_title": "영문 위키백과 · Achillea millefolium",
+      "source_url": "https://en.wikipedia.org/wiki/Achillea_millefolium#Culture"
+    },
     "korean_name": "서양톱풀",
     "scientific_name": "Achillea millefolium",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q25408",
@@ -1146,6 +1180,11 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1383115478"
   },
   "Zinnia": {
+    "flower_language_story": {
+      "summary": "백일홍속의 대표종인 백일홍은 여름부터 가을까지 오랫동안 꽃을 피웁니다. 일본 꽃말 자료에서는 그 긴 시간에 멀리 있는 친구를 향한 그리움이 깊어지는 모습을 겹쳐, ‘곁에 없는 친구를 생각함’이라는 뜻이 생겼다고 설명합니다.",
+      "source_title": "花言葉.net · 백일홍속 꽃말",
+      "source_url": "https://hanakotoba.net/zinnia/"
+    },
     "scientific_name": "Zinnia",
     "taxonomy_source": "https://www.wikidata.org/wiki/Q205106",
     "description": "백일홍속(Zinnia)은 국화과에 속하며, 긴 꽃대 끝에 선명한 색의 꽃이 하나씩 피는 식물 무리입니다. 학명은 18세기 독일의 식물학자 요한 고트프리트 친의 이름에서 따왔습니다.",
@@ -1159,6 +1198,16 @@
     "details_source": "https://en.wikipedia.org/w/index.php?oldid=1386401947"
   },
   "Carnation": {
+    "flower_language_story": {
+      "summary": "미국에서 어머니날을 정착시키는 데 앞장선 애나 자비스는 어머니가 기르던 흰 카네이션을 떠올려 이 꽃을 기념일의 상징으로 골랐습니다. 그는 시들 때도 꽃잎이 안쪽으로 오므라드는 모습에서 자녀를 품는 어머니의 마음을 보았습니다.",
+      "source_title": "영문 위키백과 · Anna Jarvis",
+      "source_url": "https://en.wikipedia.org/wiki/Anna_Jarvis",
+      "related_example": {
+        "summary": "줄리아 마거릿 캐머런의 1874년 사진에서 손녀 애들린은 옅은색 카네이션을 들고 있습니다. 모건의 전시 해설은 이 꽃이 당시 사랑과 헌신을 나타냈다고 설명합니다.",
+        "source_title": "The Morgan Library & Museum · 애들린 노먼 전시 해설",
+        "source_url": "https://www.themorgan.org/sites/default/files/pdf/exhibitions/JuliaMargaretCameronLargePrintLabels.pdf#page=22"
+      }
+    },
     "scientific_name": "Dianthus caryophyllus",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Dianthus_caryophyllus",
     "usage": "꽃다발이나 코르사주에 쓰이며, 어버이날과 스승의 날에 감사의 뜻을 전하는 꽃으로도 사용합니다.",
@@ -1168,16 +1217,31 @@
     }
   },
   "Chrysanthemum": {
+    "flower_language_story": {
+      "summary": "다른 꽃이 드물어진 늦가을에 국화는 서리를 맞으면서도 꽃을 피웁니다. 옛사람들은 이 모습에서 어려운 때에도 품위와 절개를 지키는 군자를 떠올려 국화를 사군자의 하나로 꼽았습니다. 도감의 ‘고귀한 마음’과 ‘존경’을 이해할 수 있는 배경입니다.",
+      "source_title": "한국민족문화대백과사전 · 국화",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0006563"
+    },
     "scientific_name": "Chrysanthemum",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Chrysanthemum",
     "usage": "가을 화단이나 화분에 심어 감상하고 꽃꽂이에도 사용합니다."
   },
   "Daisy": {
+    "flower_language_story": {
+      "summary": "데이지의 ‘순수함’이라는 꽃말에는 흰 꽃잎을 바라본 옛 시인들의 비유가 담겨 있습니다. 앙리에타 뒤몽의 꽃말 책은 셰익스피어가 데이지의 흰 꽃잎을 순수함에 빗댔으며 후대 시인들도 같은 상징을 사용했다고 설명합니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 39쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Bellis perennis",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Bellis_perennis",
     "usage": "화단 가장자리나 화분에 심어 꽃을 감상합니다."
   },
   "Hydrangea": {
+    "flower_language_story": {
+      "summary": "1843년판 꽃말 사전은 수국의 풍성하고 화려한 꽃송이를 보고도 차가운 인상을 느낀다고 기록했습니다. 겉으로는 화려하지만 마음을 내어 주지 않는 사람을 떠올린 이 비유에서 ‘당신은 차갑습니다’라는 뜻이 나왔습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · PDF 331쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/n330/mode/1up"
+    },
     "scientific_name": "Hydrangea",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Hydrangea",
     "usage": "풍성한 꽃차례를 감상할 수 있도록 정원과 화분에 심거나 꽃꽂이에 사용합니다.",
@@ -1187,16 +1251,36 @@
     }
   },
   "Lavender": {
+    "flower_language_story": {
+      "summary": "옛사람들은 라벤더 주변에 독사가 숨는다고 믿어 가까이 갈 때 조심했다고 합니다. 앙리에타 뒤몽은 라벤더를 ‘불신’이라는 꽃말로 소개하며, 그 배경에 이 민간 믿음을 기록했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 36쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Lavandula",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Lavandula",
     "usage": "향을 즐기는 관상용으로 기르거나 꽃을 말려 방향 주머니에 넣습니다."
   },
   "Peony": {
+    "flower_language_story": {
+      "summary": "뒤몽의 꽃말 책에서 붉은 작약은 ‘분노’를 뜻합니다. 활짝 핀 붉은 꽃의 불꽃 같은 색이 화가 났을 때 치밀어 오르는 열기를 떠올리게 한다는 해석입니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 85쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Paeonia",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Peony",
     "usage": "큰 꽃을 감상하기 위해 정원에 심으며, 꽃다발과 꽃꽂이에도 사용합니다."
   },
   "Rose": {
+    "flower_language_story": {
+      "summary": "장미가 사랑의 상징으로 읽힌 배경에는 고대의 신화가 있습니다. 식물 민속을 기록한 디슬턴다이어에 따르면 장미는 사랑의 여신에게 바쳐졌고, 여러 시대의 시인들도 장미를 사랑의 꽃으로 노래했습니다.",
+      "source_title": "T. F. Thiselton-Dyer · The Folk-lore of Plants (1889)",
+      "source_url": "https://www.gutenberg.org/ebooks/10118",
+      "related_example": {
+        "summary": "중세 프랑스의 《장미 이야기》에서도 정원 속 장미는 화자가 사랑하는 사람을 나타냅니다.",
+        "source_title": "The Morgan Library & Museum · 장미 이야기 전시 해설",
+        "source_url": "https://www.themorgan.org/sites/default/files/pdf/exhibitions/MedievalMoneyLargePrintLabels.pdf#page=50"
+      }
+    },
     "scientific_name": "Rosa",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Rose",
     "usage": "꽃다발과 꽃꽂이에 쓰이며, 기념일에 마음을 전하는 선물로도 자주 사용합니다.",
@@ -1206,11 +1290,21 @@
     }
   },
   "Tulip": {
+    "flower_language_story": {
+      "summary": "19세기 꽃말 책에서 튤립은 ‘사랑의 고백’을 뜻합니다. 앙리에타 뒤몽이 소개한 해석에 따르면, 불꽃 같은 빛깔과 숯처럼 어두운 꽃의 중심에 사랑으로 달아오른 얼굴과 속이 타는 마음을 빗댔습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 48쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Tulipa",
     "taxonomy_source": "https://en.wikipedia.org/wiki/Tulip",
     "usage": "봄 화단과 화분에 심어 감상하며, 꽃다발과 꽃꽂이에도 사용합니다."
   },
   "Sunflower": {
+    "flower_language_story": {
+      "summary": "뒤몽은 해바라기의 황금빛 꽃밭을 금으로 착각했다는 일화를 전합니다. 실제 금처럼 보이는 꽃의 모습에서 빛나는 겉모습이 참된 부를 보장하지 않는다는 비유를 끌어내 ‘허황된 부’라는 뜻을 설명했습니다.",
+      "source_title": "Henrietta Dumont · The Language of Flowers (1851) · 104쪽",
+      "source_url": "https://www.gutenberg.org/ebooks/71779"
+    },
     "scientific_name": "Helianthus annuus",
     "taxonomy_source": "https://powo.science.kew.org/taxon/119003-2",
     "usage": "정원에서 꽃을 감상하고, 씨앗은 식용이나 기름을 만드는 데 씁니다.",
@@ -1222,18 +1316,33 @@
     }
   },
   "Cherry Blossom": {
+    "flower_language_story": {
+      "summary": "일본 와카에서는 벚꽃이 한꺼번에 피었다가 짧은 시간에 지는 모습에 덧없는 삶을 빗댔습니다. 만개하는 순간의 아름다움과 곧 사라지는 아쉬움이 함께 있어, 벚꽃은 삶의 덧없음을 표현하는 상징으로 쓰였습니다.",
+      "source_title": "영문 위키백과 · Cherry blossom",
+      "source_url": "https://en.wikipedia.org/wiki/Cherry_blossom#Symbolism_in_Japan"
+    },
     "scientific_name": "Prunus",
     "taxonomy_source": "https://powo.science.kew.org/taxon/30003057-2",
     "usage": "봄꽃을 감상하기 위해 벚나무를 정원, 공원과 가로에 심습니다.",
     "details_source": "https://www.rhs.org.uk/plants/prunus/large-prunus-ornamental-cherry"
   },
   "Baby's Breath": {
+    "flower_language_story": {
+      "summary": "안개꽃은 작고 가벼운 꽃송이로 꽃다발 속 다른 꽃을 돋보이게 합니다. HanaPrime은 이 모습에서 ‘감사’와 ‘친절’이라는 꽃말이 나왔다고 설명합니다. 결혼식 부케와 장식에 자주 쓰이는 안개꽃에는 ‘행복’이라는 뜻도 붙었다고 합니다.",
+      "source_title": "HanaPrime · 안개꽃 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/babys-breath/"
+    },
     "scientific_name": "Gypsophila",
     "taxonomy_source": "https://powo.science.kew.org/taxon/6285-1",
     "usage": "작은 꽃이 모여 피어 꽃다발에서 다른 꽃 사이를 채우는 소재로 쓰입니다.",
     "details_source": "https://plants.ces.ncsu.edu/plants/gypsophila-paniculata/"
   },
   "Freesia": {
+    "flower_language_story": {
+      "summary": "HanaPrime은 향긋한 내음과 맑고 꾸밈없는 인상에서 프리지아의 ‘순결’, ‘우아함’, ‘천진난만’ 같은 꽃말이 나왔다고 설명합니다.",
+      "source_title": "HanaPrime · 프리지아 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/freesia/"
+    },
     "scientific_name": "Freesia",
     "taxonomy_source": "https://powo.science.kew.org/taxon/331198-2",
     "usage": "향기로운 꽃을 감상하기 위해 화분에 기르거나 꽃다발과 꽃꽂이에 사용합니다.",

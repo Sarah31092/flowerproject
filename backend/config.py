@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 from pydantic import SecretStr
@@ -9,6 +10,7 @@ DATA_FILE = ROOT_DIR / "data" / "flowers.json"
 FLOWER_LANGUAGE_FILE = ROOT_DIR / "data" / "language-of-flowers.csv"
 FLOWER_PHOTO_FILE = ROOT_DIR / "data" / "flower-photos.json"
 FLOWER_PROFILE_FILE = ROOT_DIR / "data" / "flower-profiles.json"
+FLOWER_CATALOG = json.loads((ROOT_DIR / "data" / "flower-catalog.json").read_text(encoding="utf-8"))
 COLLECTION_NAME = "flowers"
 
 

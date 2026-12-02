@@ -11,6 +11,7 @@ from backend.config import (
     CHROMA_DIR,
     COLLECTION_NAME,
     DATA_FILE,
+    FLOWER_CATALOG,
     FLOWER_LANGUAGE_FILE,
     FLOWER_PHOTO_FILE,
     FLOWER_PROFILE_FILE,
@@ -102,17 +103,18 @@ class FlowerStore:
                 for entry in flower.get("reference_meanings", [])
             )
         ]
+        flowers_by_name = {
+            flower["name"]: flower for flower in flowers
+        }
         collection_count = self.collection.count()
-        if len(reference_matches) >= limit or collection_count == 0:
+        if len(reference_matches) >= limit or collection_count == 0 or not flowers_by_name:
             return reference_matches[:limit]
         data = self.collection.query(
             query_texts=[query],
             n_results=collection_count,
-            include=["documents", "metadatas", "distances"],
+            where={"name": {"$in": list(flowers_by_name)}},
+            include=["metadatas", "distances"],
         )
-        flowers_by_name = {
-            flower["name"]: flower for flower in flowers
-        }
         items = reference_matches
         matched_names = {flower["name"] for flower in items}
         for metadata, distance in zip(
@@ -142,6 +144,8 @@ class FlowerStore:
         for flower in flowers:
             for field, value in profiles.get(flower.get("english"), {}).items():
                 flower.setdefault(field, value)
+            if number := FLOWER_CATALOG["local_numbers"].get(flower.get("english")):
+                flower["original_number"] = number
         if not FLOWER_LANGUAGE_FILE.is_file():
             return flowers
 
@@ -171,6 +175,8 @@ class FlowerStore:
                         flower["photo"] = photos[name]
                     for field, value in profiles.get(name, {}).items():
                         flower.setdefault(field, value)
+                    if number := FLOWER_CATALOG["local_numbers"].get(name):
+                        flower["original_number"] = number
                     by_english_name[key] = flower
                     flowers.append(flower)
                 entry = {"color": color, "meaning": meaning}

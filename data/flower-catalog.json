@@ -1,0 +1,1325 @@
+{
+  "local_numbers": {
+    "Rose": 1,
+    "Lavender": 2,
+    "Sunflower": 3,
+    "Chrysanthemum": 4,
+    "Tulip": 5,
+    "Carnation": 6,
+    "Cherry Blossom": 7,
+    "Hydrangea": 8,
+    "Baby's Breath": 9,
+    "Daisy": 10,
+    "Peony": 11,
+    "Freesia": 12,
+    "Abatina": 13,
+    "Acanthus": 14,
+    "Amaryllis": 16,
+    "Anemone": 17,
+    "Apple blossom": 19,
+    "Aster": 21,
+    "Begonia": 23,
+    "Belledonna": 24,
+    "Black-eyed Susan": 26,
+    "Bluebell": 27,
+    "Borage": 28,
+    "Butterfly weed": 29,
+    "Camellia, pink": 30,
+    "Camellia, red": 31,
+    "Camellia, white": 32,
+    "Candytuft": 33,
+    "Chamomile": 34,
+    "Clematis": 36,
+    "Columbine": 37,
+    "Coreopsis": 38,
+    "Crab blossom": 40,
+    "Cyclamen": 41,
+    "Edelweiss": 43,
+    "Forget-me-not": 46,
+    "Gardenia": 47,
+    "Geranium": 48,
+    "Gladiolus": 49,
+    "Goldenrod": 50,
+    "Hibiscus": 51,
+    "Honeysuckle": 53,
+    "Hyacinth": 54,
+    "Hyssop": 55,
+    "Iris": 56,
+    "Jasmine": 58,
+    "Lady’s Slipper": 59,
+    "Larkspur": 60,
+    "Lily-of-the-valley": 62,
+    "Marigold": 63,
+    "Morning glory": 66,
+    "Myrtle": 67,
+    "Pansy": 70,
+    "Poppy": 73,
+    "Rhododendron": 74,
+    "Rosemary": 75,
+    "Salvia": 78,
+    "Speedwell": 83,
+    "Sunflower, dwarf": 84,
+    "Sunflower, tall": 85,
+    "Sweet William": 86,
+    "Sweet woodruff": 87,
+    "Tansy": 88,
+    "Thyme": 90,
+    "Valerian": 91,
+    "Wallflower": 92,
+    "Yarrow": 93,
+    "Zinnia": 94,
+    "Calla Lily": 144,
+    "Heliotrope": 192,
+    "Lotus Flower": 227,
+    "Dahlia": 242,
+    "Hollyhock": 246,
+    "Clover": 247,
+    "Bachelor’s button": 255,
+    "Day Lily": 268,
+    "Snapdragon": 335,
+    "Nasturtium": 340,
+    "Magnolia": 357,
+    "Lilac": 362,
+    "Violet": 385,
+    "Sweet pea": 416,
+    "Crocus": 441,
+    "Daffodil": 452
+  },
+  "public_numbers": {
+    "140": 1,
+    "244": 3,
+    "147": 6,
+    "166": 8,
+    "363": 99,
+    "361": 101,
+    "359": 103,
+    "355": 107,
+    "353": 109,
+    "351": 111,
+    "350": 112,
+    "345": 117,
+    "344": 118,
+    "343": 119,
+    "342": 120,
+    "341": 121,
+    "339": 123,
+    "338": 124,
+    "337": 125,
+    "334": 127,
+    "333": 128,
+    "332": 129,
+    "330": 131,
+    "329": 132,
+    "328": 133,
+    "327": 134,
+    "326": 135,
+    "325": 136,
+    "324": 137,
+    "317": 144,
+    "315": 146,
+    "313": 148,
+    "311": 150,
+    "310": 151,
+    "308": 153,
+    "307": 154,
+    "306": 155,
+    "305": 156,
+    "303": 158,
+    "302": 159,
+    "300": 161,
+    "299": 162,
+    "298": 163,
+    "297": 164,
+    "295": 166,
+    "293": 168,
+    "291": 170,
+    "286": 175,
+    "284": 177,
+    "283": 178,
+    "282": 179,
+    "280": 181,
+    "277": 184,
+    "276": 185,
+    "271": 190,
+    "270": 191,
+    "269": 192,
+    "268": 193,
+    "266": 195,
+    "263": 198,
+    "261": 200,
+    "260": 201,
+    "259": 202,
+    "258": 203,
+    "257": 204,
+    "255": 206,
+    "254": 207,
+    "253": 208,
+    "252": 209,
+    "251": 210,
+    "249": 212,
+    "248": 213,
+    "247": 214,
+    "242": 218,
+    "241": 219,
+    "240": 220,
+    "236": 224,
+    "235": 225,
+    "233": 227,
+    "231": 229,
+    "230": 230,
+    "229": 231,
+    "228": 232,
+    "227": 233,
+    "226": 234,
+    "225": 235,
+    "222": 238,
+    "221": 239,
+    "220": 240,
+    "219": 241,
+    "218": 242,
+    "217": 243,
+    "216": 244,
+    "215": 245,
+    "214": 246,
+    "213": 247,
+    "212": 248,
+    "210": 250,
+    "209": 251,
+    "208": 252,
+    "207": 253,
+    "206": 254,
+    "205": 255,
+    "204": 256,
+    "203": 257,
+    "202": 258,
+    "201": 259,
+    "199": 261,
+    "197": 263,
+    "196": 264,
+    "194": 266,
+    "193": 267,
+    "192": 268,
+    "191": 269,
+    "189": 271,
+    "188": 272,
+    "187": 273,
+    "186": 274,
+    "185": 275,
+    "184": 276,
+    "183": 277,
+    "181": 279,
+    "179": 281,
+    "178": 282,
+    "177": 283,
+    "176": 284,
+    "175": 285,
+    "174": 286,
+    "173": 287,
+    "172": 288,
+    "171": 289,
+    "170": 290,
+    "168": 292,
+    "167": 293,
+    "165": 294,
+    "163": 296,
+    "162": 297,
+    "161": 298,
+    "160": 299,
+    "159": 300,
+    "158": 301,
+    "157": 302,
+    "156": 303,
+    "155": 304,
+    "154": 305,
+    "152": 307,
+    "151": 308,
+    "150": 309,
+    "148": 311,
+    "146": 312,
+    "143": 315,
+    "142": 316,
+    "141": 317,
+    "137": 320,
+    "136": 321,
+    "135": 322,
+    "134": 323,
+    "132": 325,
+    "131": 326,
+    "130": 327,
+    "129": 328,
+    "128": 329,
+    "127": 330,
+    "126": 331,
+    "125": 332,
+    "124": 333,
+    "123": 334,
+    "122": 335,
+    "121": 336,
+    "120": 337,
+    "118": 339,
+    "117": 340,
+    "115": 342,
+    "114": 343,
+    "111": 346,
+    "106": 351,
+    "105": 352,
+    "104": 353,
+    "103": 354,
+    "102": 355,
+    "101": 356,
+    "100": 357,
+    "99": 358,
+    "98": 359,
+    "97": 360,
+    "96": 361,
+    "95": 362,
+    "94": 363,
+    "93": 364,
+    "92": 365,
+    "91": 366,
+    "90": 367,
+    "89": 368,
+    "88": 369,
+    "87": 370,
+    "86": 371,
+    "85": 372,
+    "84": 373,
+    "83": 374,
+    "82": 375,
+    "80": 377,
+    "78": 379,
+    "77": 380,
+    "76": 381,
+    "75": 382,
+    "74": 383,
+    "73": 384,
+    "72": 385,
+    "71": 386,
+    "70": 387,
+    "69": 388,
+    "68": 389,
+    "67": 390,
+    "66": 391,
+    "63": 394,
+    "61": 396,
+    "59": 398,
+    "58": 399,
+    "53": 404,
+    "49": 408,
+    "48": 409,
+    "47": 410,
+    "46": 411,
+    "45": 412,
+    "44": 413,
+    "42": 415,
+    "41": 416,
+    "40": 417,
+    "39": 418,
+    "38": 419,
+    "37": 420,
+    "34": 423,
+    "30": 427,
+    "29": 428,
+    "28": 429,
+    "19": 438,
+    "16": 441,
+    "15": 442,
+    "14": 443,
+    "12": 445,
+    "11": 446,
+    "7": 450,
+    "5": 452,
+    "3": 454,
+    "2": 455
+  },
+  "excluded_public_flowers": {
+    "335": "올리브",
+    "366": "월귤",
+    "365": "죽절초",
+    "364": "호자나무",
+    "362": "수호초",
+    "360": "관중",
+    "358": "속새",
+    "357": "자금우",
+    "356": "백량금",
+    "354": "만년청",
+    "352": "공작고사리(아디안텀)",
+    "349": "크로톤",
+    "348": "유자나무",
+    "347": "소나무",
+    "346": "산세베리아",
+    "340": "네오레겔리아",
+    "336": "감귤",
+    "331": "백리향",
+    "323": "송악",
+    "322": "파리지옥",
+    "321": "안개초",
+    "320": "크립탄서스",
+    "319": "행운목",
+    "318": "칼라디움",
+    "316": "유칼리",
+    "314": "용설란",
+    "312": "오렌지",
+    "309": "사철나무",
+    "304": "측백나무",
+    "301": "호프",
+    "296": "은행나무",
+    "294": "오미자",
+    "292": "억새",
+    "290": "아스파라거스",
+    "289": "수크령",
+    "288": "시클라멘",
+    "287": "석류",
+    "285": "사과나무",
+    "281": "박하",
+    "279": "담쟁이덩굴",
+    "278": "단풍나무",
+    "275": "감",
+    "274": "염주",
+    "273": "수세미",
+    "272": "떡갈나무",
+    "267": "콜레우스",
+    "265": "주목",
+    "264": "조",
+    "262": "아네모네",
+    "256": "버즘나무(플라타너스)",
+    "250": "꽈리",
+    "246": "국화",
+    "245": "갈대",
+    "243": "포도",
+    "239": "참깨",
+    "238": "생강",
+    "237": "좀작살나무",
+    "234": "오리나무",
+    "232": "색동호박",
+    "224": "밤나무",
+    "223": "무화과",
+    "211": "우엉",
+    "200": "미나리",
+    "198": "목화",
+    "195": "델피니움",
+    "190": "댑싸리",
+    "182": "뽕나무",
+    "180": "토마토",
+    "169": "딸기",
+    "164": "부들",
+    "153": "글라디올러스",
+    "149": "클레마티스",
+    "145": "대나무",
+    "144": "산마늘",
+    "139": "작약",
+    "138": "은방울꽃",
+    "133": "물푸레나무",
+    "119": "회양목",
+    "116": "포플러",
+    "113": "전나무(젓나무)",
+    "112": "자작나무",
+    "110": "월계수",
+    "109": "아이리스",
+    "108": "아디안텀",
+    "107": "수양버들",
+    "81": "히아신스",
+    "79": "팬지",
+    "65": "벚나무",
+    "64": "버드나무",
+    "62": "고사리",
+    "60": "우산나물",
+    "57": "렉스베고니아",
+    "56": "석위",
+    "55": "고란초",
+    "54": "프리지아",
+    "52": "너도밤나무",
+    "51": "필레아",
+    "50": "끈끈이주걱",
+    "43": "산거울",
+    "36": "디펜바키아",
+    "35": "코르딜리네",
+    "33": "냉이",
+    "32": "남천",
+    "31": "네펜데스",
+    "27": "구상나무",
+    "26": "꽝꽝나무",
+    "25": "산호수",
+    "24": "굴거리나무",
+    "23": "사스레피나무",
+    "22": "호랑가시나무",
+    "21": "파초",
+    "20": "우단일엽",
+    "18": "팔손이",
+    "17": "벤자민고무나무",
+    "13": "치자나무",
+    "10": "우묵사스레피",
+    "9": "아마릴리스",
+    "8": "아나나스",
+    "6": "파키라",
+    "4": "삼나무",
+    "1": "향나무"
+  },
+  "public_stories": {
+    "2": {
+      "summary": "나도풍란은 남부 해안의 바위나 나무에 붙어 자라며, 자연에서는 꽃이 피기까지 여러 해가 걸립니다. 국립원예특작과학원은 바닷가에서 오랫동안 바람을 견디며 자라는 모습 때문에 ‘인내’라는 꽃말이 붙었을 것으로 설명합니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 나도풍란",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=1&fDay=2"
+    },
+    "3": {
+      "summary": "군자란의 일본 이름은 ‘군자의 난초’라는 뜻입니다. 두툼한 잎과 화려한 꽃이 난초를 연상시켜 이런 이름으로 불렸다고 합니다.",
+      "source_title": "군자란 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/kaffir-lily/"
+    },
+    "7": {
+      "summary": "1843년판 꽃말 책은 스토크가 장미나 백합과는 다른 매력을 가졌다고 설명합니다. 꽃의 화려함과 향기가 오래 이어지는 특성을 들어 ‘오래 지속되는 아름다움’이라는 뜻을 붙였습니다.",
+      "source_title": "The Language of Flowers with Illustrative Poetry (1843) · PDF 166쪽",
+      "source_url": "https://archive.org/details/languageflowers00shobb/page/n165/mode/1up"
+    },
+    "12": {
+      "summary": "브리세아의 속명은 19세기 네덜란드 식물학자이자 의사였던 빌럼 헨드릭 더 프리서를 기리기 위해 붙였습니다.",
+      "source_title": "브리세아 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/vriesea/common-name/vriesea/"
+    },
+    "14": {
+      "summary": "빅토리아 시대에는 꽃을 조합해 말로 전하기 어려운 마음을 전했습니다. RHS가 소개한 꽃말 자료에서 붉은 장미가 사랑을 표현했다면, 난초인 카틀레야는 상대의 성숙한 매력을 칭찬하는 꽃이었습니다.",
+      "source_title": "RHS · The Language of Flowers – a Lover’s Code",
+      "source_url": "https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/the-language-of-flowers"
+    },
+    "15": {
+      "summary": "온시디움의 넓게 펼쳐진 입술꽃잎은 춤출 때 퍼지는 드레스 자락처럼 보입니다. 이 모습에서 ‘함께 춤춰요’라는 꽃말이 붙었다고 합니다.",
+      "source_title": "온시디움 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/dancing-lady-orchid/"
+    },
+    "19": {
+      "summary": "잎 사이에서 피어나는 작고 사랑스러운 꽃송이에서 ‘작은 사랑’이라는 꽃말이 비롯됐다고 합니다.",
+      "source_title": "아프리칸 바이올렛 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/african-violet/"
+    },
+    "28": {
+      "summary": "필립스는 프리뮬러류의 프림로즈가 여름이 오기 전 일찍 피며 은은한 향과 빛깔을 지닌다고 썼습니다. 계절이 시작되는 무렵 피는 이 꽃을 어린 시절에서 어른으로 넘어가는 ‘이른 청춘’에 빗댔습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 128쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/128/mode/1up"
+    },
+    "30": {
+      "summary": "칼세올라리아의 꽃 아래쪽은 돈을 넣는 복주머니처럼 부풉니다. 이 자료에서는 지갑을 닮은 모양에서 부와 금전적 도움을 떠올려 ‘원조’라는 꽃말이 붙었다고 설명합니다.",
+      "source_title": "칼세올라리아 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/calceolaria/"
+    },
+    "34": {
+      "summary": "서천 마량리에는 바닷가의 꽃을 가져다 잘 가꾸면 마을에 웃음이 끊이지 않을 것이라는 꿈을 꾼 관리가 동백을 심었다는 전설이 전해집니다. 동백나무 숲에 마을의 평안과 번영을 바라는 마음을 담은 이야기입니다.",
+      "source_title": "한국민족문화대백과사전 · 서천 마량리 동백나무 숲",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0017326",
+      "related_example": {
+        "summary": "국가유산포털에서 서천 마량리 동백나무 숲의 사진과 지정 정보를 볼 수 있습니다.",
+        "source_title": "국가유산포털 · 서천 마량리 동백나무 숲",
+        "source_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363401690000&pageNo=1_1_2_0"
+      }
+    },
+    "37": {
+      "summary": "펠프스는 1852년 식물학 교재의 꽃말 목록에 레몬을 ‘신중함’의 상징으로 실었습니다. 같은 교재에서도 오렌지꽃에는 결혼 축하라는 별도의 뜻을 붙여, 가까운 식물끼리도 서로 다른 메시지를 전하게 했습니다.",
+      "source_title": "뉴욕식물원 도서관 · 꽃말 색인",
+      "source_url": "https://libguides.nybg.org/c.php?g=655076&p=4597819"
+    },
+    "38": {
+      "summary": "무스카리의 청보라색에 슬픔을 연상하는 서양의 색채 상징을 겹쳐 ‘실망’이라는 꽃말이 붙었다는 설명이 있습니다.",
+      "source_title": "무스카리 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/grape-hyacinth/"
+    },
+    "39": {
+      "summary": "산자고의 이름에는 시어머니가 산에서 별 모양의 작은 꽃을 발견했다는 이야기가 전해집니다. 전승에서는 시어머니가 그 꽃의 뿌리로 아픈 며느리를 돌봤다고 합니다.",
+      "source_title": "산자고 이야기",
+      "source_url": "https://v.daum.net/v/20250326233008171"
+    },
+    "40": {
+      "summary": "스노우드롭은 나무에 잎도 나지 않고 땅에 서리와 눈이 남아 있을 때 작은 꽃을 피웁니다. 잉그램은 추위 속에서 먼저 모습을 드러내는 꽃이 봄이 멀지 않았다는 용기를 준다고 보아 ‘희망’과 연결했습니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 184쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n183/mode/1up"
+    },
+    "42": {
+      "summary": "복수초라는 이름에는 복과 장수를 바라는 뜻이 담겨 있습니다. 한국민족문화대백과사전은 이 이름과 함께 ‘영원한 행복’이라는 꽃말을 소개합니다. 복이 오래 이어지기를 바라는 마음이 이름과 꽃말에 함께 담겨 있습니다.",
+      "source_title": "한국민족문화대백과사전 · 봄",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0023778"
+    },
+    "45": {
+      "summary": "필립스는 아잘레아가 비료를 많이 준 정원 흙보다 척박한 흙에서 잘 자란다고 관찰했습니다. 적은 것을 받고도 잘 자라는 모습에 빗대어 ‘절제’의 상징으로 삼았습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · 301쪽",
+      "source_url": "https://archive.org/details/floralemblems00phi/page/301/mode/1up"
+    },
+    "46": {
+      "summary": "안스리움의 하트 모양과 선명한 색이 누군가를 몹시 그리워하는 마음을 떠올리게 해 ‘번뇌’라는 꽃말이 나왔다는 설명이 있습니다.",
+      "source_title": "안스리움 이야기",
+      "source_url": "https://hananokotoba.com/t1201/"
+    },
+    "47": {
+      "summary": "골담초의 한자 이름에는 ‘뼈를 맡는 풀’이라는 뜻이 담겨 있습니다. 이 이름에는 예로부터 뿌리를 뼈나 관절과 관련된 증상에 쓰던 관습이 반영돼 있습니다.",
+      "source_title": "골담초 이야기",
+      "source_url": "https://clik.nanet.go.kr/clikr-collection/policyinfo/95/624/2024/CLIKC5277712354300753_attach_1.pdf#page=35"
+    },
+    "48": {
+      "summary": "에크메아의 속명은 그리스어로 ‘창’을 뜻하는 말에서 왔습니다. 노스캐롤라이나주립대학교는 뾰족하게 솟는 꽃차례에 빗댄 이름으로 풀이합니다.",
+      "source_title": "에크메아 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/aechmea/common-name/urn-plant/"
+    },
+    "58": {
+      "summary": "깽깽이풀 씨앗에는 개미를 끌어들이는 부분이 있어 개미가 씨앗을 옮깁니다. 농촌진흥청 자료는 이 때문에 개미가 다니는 길을 따라 꽃이 드문드문 자라는 모습과 이름을 연결합니다.",
+      "source_title": "깽깽이풀 이야기",
+      "source_url": "https://www.rda.go.kr/download_file/act/bookcafe064.PDF#page=42"
+    },
+    "61": {
+      "summary": "갯버들의 부드러운 꽃이삭은 일본에서 고양이 꼬리에 비유되어 ‘네코야나기’라는 이름이 붙었습니다. 《만요슈》에는 오토모노 사카노우에노 이라쓰메가 산자락에 아직 눈이 내리는데 물가의 버들은 벌써 움텄다고 노래한 시가 전해집니다.",
+      "source_title": "季節の花300 · 갯버들 이름 이야기",
+      "source_url": "https://www.hana300.com/nekoya.html"
+    },
+    "63": {
+      "summary": "HanaPrime은 흰 데이지에서 꾸밈없고 순수한 아이의 모습을 떠올려 ‘순진함’이라는 꽃말이 붙었다고 설명합니다.",
+      "source_title": "잉글리쉬데이지 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/daisy/"
+    },
+    "66": {
+      "summary": "구례 산동에서는 중국 산둥에서 시집온 여인이 고향을 잊지 않으려고 가져온 산수유를 심었다는 이야기가 전해집니다. 그 나무를 구례 산수유의 시작으로 여기고 마을 의식도 그곳에서 지냈다고 합니다. 오랫동안 고향을 기억한다는 전승은 ‘지속’과 ‘불변’이라는 꽃말을 떠올리게 합니다.",
+      "source_title": "농촌진흥청 · 마을을 묶어주는 나무 구례 산수유군락지",
+      "source_url": "https://www.rda.go.kr/webzine/2020/04/sub3-3.html"
+    },
+    "67": {
+      "summary": "서향은 겨울에도 푸른 잎을 간직해 ‘불멸’이라는 꽃말이 붙었다고 합니다. 속명 다프네는 그리스 신화에서 월계수로 변한 요정의 이름입니다. 하나시루베는 서향에 붙는 ‘명예’와 가까운 ‘영광’이라는 뜻을 월계관의 상징과 연결해 설명합니다.",
+      "source_title": "花しるべ · 서향 꽃말",
+      "source_url": "https://hanashirube.jp/flower/daphne/"
+    },
+    "69": {
+      "summary": "서울시 자료는 우리나라에 자생하는 히어리의 이름이 전라도에서 쓰이던 ‘시오리나무’에서 왔다고 소개합니다. 봄에 작은 노란 꽃이 이삭 모양으로 모여 핍니다.",
+      "source_title": "히어리 이야기",
+      "source_url": "https://news.seoul.go.kr/env/archives/518285"
+    },
+    "73": {
+      "summary": "조팝나무에 작은 흰 꽃이 가득 달리면 튀긴 좁쌀을 가지에 붙여 놓은 것처럼 보입니다. 이 모습에서 조팝나무라는 우리말 이름이 붙었다고 합니다.",
+      "source_title": "조팝나무 이야기",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0052732"
+    },
+    "74": {
+      "summary": "당진 면천에는 병든 아버지 복지겸을 위해 딸이 오래 기도하고, 산신령의 말을 따라 진달래로 술을 빚었다는 전설이 전해집니다. 당진에서 진달래는 이 효도 이야기와 면천 두견주에 함께 등장하며, 오늘날 시화로도 쓰입니다.",
+      "source_title": "디지털당진문화대전 · 진달래",
+      "source_url": "https://dangjin.grandculture.net/dangjin/toc/GC06400364"
+    },
+    "76": {
+      "summary": "케이트 그리너웨이의 19세기 영국 꽃말 사전은 튤립에 ‘명성’이라는 뜻을 실었습니다. 색을 따로 지정한 튤립에도 별도의 뜻을 적어, 당시에는 같은 꽃을 여러 의미로 읽었음을 보여 줍니다.",
+      "source_title": "튜립 이야기",
+      "source_url": "https://www.gutenberg.org/files/31591/31591-h/31591-h.htm"
+    },
+    "80": {
+      "summary": "황매화의 속명 케리아는 중국에서 이 식물을 들여온 스코틀랜드의 윌리엄 커를 기려 붙인 이름입니다. 일본의 꽃말 자료에도 황매화에 ‘숭고’라는 뜻이 실려 있습니다.",
+      "source_title": "황매화 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/japanese-kerria/"
+    },
+    "82": {
+      "summary": "피나물의 노란 꽃만 보면 이름을 짐작하기 어렵습니다. 국립백두대간수목원 자료에 따르면, 피나물이라는 이름은 식물에서 나오는 붉은 유액에서 유래했습니다.",
+      "source_title": "피나물 이야기",
+      "source_url": "https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&recommendIdx=58958"
+    },
+    "83": {
+      "summary": "가지가 한 자리에서 세 갈래로 나뉘는 모습이 삼지닥나무의 일본 이름 ‘미쓰마타’에 담겨 있습니다. 이 자료에서 소개하는 꽃말 가운데에는 가족의 유대를 뜻하는 말도 있습니다.",
+      "source_title": "삼지닥나무 이야기",
+      "source_url": "https://hananokotoba.com/mitsumata/"
+    },
+    "84": {
+      "summary": "안산 풍도 주민들은 노루귀와 복수초, 변산바람꽃처럼 이른 봄을 알리는 여러 야생화를 ‘유정꽃’이라 불렀습니다. 섬에서 노루귀를 다른 봄꽃과 함께 부르던 지역의 이름입니다.",
+      "source_title": "디지털안산문화대전 · 풍도대극, 갈기복수초, 노루귀의 천지",
+      "source_url": "https://ansan.grandculture.net/ansan/toc/GC025D020202"
+    },
+    "85": {
+      "summary": "미선나무라는 이름은 둥글고 납작한 열매가 옛 부채인 미선과 닮은 데서 유래했습니다.",
+      "source_title": "미선나무 이야기",
+      "source_url": "https://www.gbmg.go.kr/tour/bbs/view.do?bIdx=38609&mId=0101050300&ptIdx=35"
+    },
+    "86": {
+      "summary": "딸을 찾아갔다가 박대받은 할머니가 쓰러진 자리에 꽃이 피었다는 이야기가 전해집니다. 몸을 굽힌 듯한 꽃대와 흰 털에서 할머니의 모습을 떠올린 이야기로, 웃어른을 대하는 태도를 돌아보게 한다는 점에서 ‘공경’이라는 꽃말과 함께 읽을 수 있습니다.",
+      "source_title": "한국민족문화대백과사전 · 식물 유래담",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0032560"
+    },
+    "87": {
+      "summary": "얼레지의 일본 이름은 ‘가타쿠리’입니다. 잎 모양이 밤나무의 떡잎을 닮아 이런 이름이 붙었다는 설이 있습니다.",
+      "source_title": "花の持つ言葉 · 얼레지 이야기",
+      "source_url": "https://www.language-of-flowers.com/hana/se-712/"
+    },
+    "91": {
+      "summary": "앉은부채의 이름을 꽃을 감싸는 포 안에 부처가 앉은 듯한 모습과 연결하는 설이 있습니다. 국립수목원 웹진은 옛 표기와 이름의 쓰임을 살펴보며 이 해석에는 이견이 있다고 소개합니다.",
+      "source_title": "앉은부채 이야기",
+      "source_url": "https://www.forest.go.kr/kna/webzine/2021/vol_130/s9.html"
+    },
+    "92": {
+      "summary": "남양주시는 개나리를 시화로 삼고, 그 꽃에 꿈과 희망을 품은 시민의 마음을 담았습니다. 도감의 ‘희망’이 지역의 공식 꽃을 설명하는 데에도 쓰인 사례입니다.",
+      "source_title": "디지털남양주문화대전 · 개나리",
+      "source_url": "https://namyangju.grandculture.net/namyangju/toc/GC08900345"
+    },
+    "93": {
+      "summary": "HanaPrime은 흰 베고니아가 사람에게 미소를 건네는 듯한 모습에서 ‘친절’이라는 꽃말이 나왔다고 설명합니다. 분홍 베고니아의 ‘정중’은 부드러운 색과 섬세한 꽃 모양에 빗댄 뜻이라고 합니다.",
+      "source_title": "HanaPrime · 꽃베고니아 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/perpetual-begonia/"
+    },
+    "94": {
+      "summary": "RHS가 소개한 1850년대의 꽃말 책에서는 라넌큘러스 한 송이도 어떻게 기울여 건네느냐에 따라 뜻이 달라졌습니다. 상대의 매력을 칭찬할 수도, 잘난 체한다고 나무랄 수도 있었습니다. 이 규칙은 도감에 ‘화사한 매력’과 ‘비난’이 나란히 적힌 배경을 보여 줍니다.",
+      "source_title": "RHS · The Language of Flowers – a Lover’s Code",
+      "source_url": "https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/the-language-of-flowers"
+    },
+    "97": {
+      "summary": "철원에서는 금낭화를 ‘밥풀꽃’이라고도 불렀습니다. 꽃 아래의 흰 부분이 밥알처럼 보여, 입술에 밥알이 붙은 채 모진 시집살이 끝에 숨진 며느리가 꽃이 됐다는 이야기가 전해집니다. 꽃의 모양에서 생겨난 철원 지역의 별명과 전설입니다.",
+      "source_title": "디지털철원문화대전 · 밥풀꽃이 된 며느리 사연",
+      "source_url": "https://cheorwon.grandculture.net/cheorwon/toc/GC07801158"
+    },
+    "98": {
+      "summary": "매실나무의 꽃인 매화는 봄 추위가 채 가시기 전에 피어납니다. 옛 문인들은 이 모습에서 어려운 때에도 지조를 지키는 사람을 떠올렸고, 매화를 시와 그림의 소재로 삼았습니다. 도감의 ‘결백’을 읽을 수 있는 배경입니다.",
+      "source_title": "한국민족문화대백과사전 · 매화문",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0018030"
+    },
+    "99": {
+      "summary": "천남성의 붉은 열매는 눈길을 끌지만 독성이 있습니다. 생생비즈는 보기 좋은 열매에 마음이 끌리는 모습을 ‘현혹’이라는 꽃말에 빗댑니다.",
+      "source_title": "천남성 이야기",
+      "source_url": "https://v.daum.net/v/ZPbkzZloAj"
+    },
+    "101": {
+      "summary": "유럽 전승에는 연인에게 꽃을 꺾어 주려던 기사가 물살에 휩쓸렸다는 이야기가 있습니다. 기사는 마지막으로 꽃을 물가에 던지며 자신을 잊지 말라고 외쳤고, 그 말이 물망초의 이름과 뜻으로 전해집니다.",
+      "source_title": "물망초 이야기",
+      "source_url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/gardenwithhousea00broo/gardenwithhousea00broo.pdf#page=81"
+    },
+    "102": {
+      "summary": "박태기나무의 일본 이름 ‘하나즈오’는 꽃빛이 소방목으로 물들인 짙은 붉은색을 닮았다는 데서 왔다고 합니다.",
+      "source_title": "박태기나무 이야기",
+      "source_url": "https://hananokotoba.com/hananonamae-9/"
+    },
+    "104": {
+      "summary": "명자꽃은 ‘아가씨나무’라고도 불립니다. 국립수목원은 진분홍 꽃이 주는 은은하고 청초한 인상에 빗대어 붙인 이름이라고 소개합니다.",
+      "source_title": "명자꽃 이야기",
+      "source_url": "https://kna.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1102&mn=UKNA_05_03&nttId=2967570"
+    },
+    "106": {
+      "summary": "심수경은 《견한잡록》에서 배를 타고 돌아오는 길에 한강가 어촌의 울타리를 따라 살구꽃이 활짝 핀 모습을 보고 시를 지었다고 기록했습니다. 살구꽃이 조선 문인의 글에서 봄날의 물가 풍경을 알리는 소재로 쓰인 사례입니다.",
+      "source_title": "한국고전종합DB · 견한잡록 · 강가 어촌의 살구꽃",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_1323A_0010_000_0010"
+    },
+    "111": {
+      "summary": "으름 열매는 익으면 껍질이 갈라져 연한 과육을 드러냅니다. 제주특별자치도 농업기술원 자료는 달콤한 과육 때문에 ‘한국산 바나나’라고도 불리는 열매를 소개합니다.",
+      "source_title": "으름 이야기",
+      "source_url": "https://agri.jeju.go.kr/files/board/%EC%B5%9C%EC%A2%85-107%ED%98%B8-%EC%95%BD%EC%9A%A9%EC%97%B4%EB%A7%A4.pdf#page=20"
+    },
+    "114": {
+      "summary": "봄맞이꽃은 이른 봄에 작은 흰 꽃을 별처럼 펼칩니다. 서울의 공원은 이른 봄꽃들이 겨울잠에서 깬 곤충에게 먹이를 주는 모습도 소개합니다.",
+      "source_title": "봄맞이꽃 이야기",
+      "source_url": "https://parks.seoul.go.kr/program/detailView.do?bIdx=2795"
+    },
+    "118": {
+      "summary": "동의나물은 그릇처럼 오목하게 모을 수 있는 잎과 밝은 노란 꽃이 눈에 띕니다. 국립원예특작과학원은 이 식물의 속명 칼타를 잔을 뜻하는 말과 연결하며, 노란 꽃빛을 더해 ‘금잔’이라는 꽃말을 풀이합니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 동의나물",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=4&fDay=27"
+    },
+    "120": {
+      "summary": "잉그램은 민들레를 두고 ‘그 사람이 나를 사랑할까?’라는 질문의 답을 꽃에 맡겼던 풍습을 기록했습니다. 또 씨앗을 불어 남는 모습을 보고 답을 점치는 놀이도 소개했습니다. 꽃으로 마음이나 앞날을 점치는 이런 풍습에서 ‘사랑의 신탁’이라는 뜻을 이해할 수 있습니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 147쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n146/mode/1up"
+    },
+    "121": {
+      "summary": "개울가 바위틈에 자라면서 단풍나무 잎처럼 갈라진 잎을 내는 모습에서 ‘돌단풍’이라는 이름이 붙었다고 국립수목원은 설명합니다.",
+      "source_title": "돌단풍 이야기",
+      "source_url": "https://kna.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1103&mn=UKNA_05_04&nttId=3157896"
+    },
+    "124": {
+      "summary": "RHS가 소개한 빅토리아 시대 자료에서는 금잔화를 머리에 꽂으면 마음의 괴로움을, 가슴께에 달면 무관심을 표현했습니다. 당시 꽃말 책들이 금잔화를 슬픔이나 괴로움과 연결하면서도, 꽃을 다는 위치에 따라 뜻을 바꾸던 사례입니다.",
+      "source_title": "RHS · The Language of Flowers – a Lover’s Code",
+      "source_url": "https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/the-language-of-flowers"
+    },
+    "127": {
+      "summary": "국립원예특작과학원은 연분홍 꽃잎에 자줏빛 줄무늬가 있는 당아욱이 보고 난 뒤에도 오래 마음에 남는다는 인상을 ‘어머니의 사랑’이라는 꽃말에 빗댑니다.",
+      "source_title": "당아욱 이야기",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fDay=6&fMonth=5"
+    },
+    "128": {
+      "summary": "19세기 미국의 교재를 쓴 펠프스는 루피너스로 ‘분개함’을 표현했습니다. 그의 목록에는 다정한 마음만큼이나 불쾌하거나 화가 난 마음을 꽃으로 전달하는 예도 들어 있습니다.",
+      "source_title": "뉴욕식물원 도서관 · 꽃말 색인",
+      "source_url": "https://libguides.nybg.org/c.php?g=655076&p=4597819"
+    },
+    "129": {
+      "summary": "칠엽수는 마로니에라는 이름으로도 알려져 있습니다. 국립원예특작과학원은 옛 서울대 문리대 교정의 마로니에가 문학을 즐기던 젊은이들의 기억에 남았다고 소개합니다. 이 자료는 마로니에에 얽힌 문학과 창작의 이미지를 ‘천재’라는 꽃말과 함께 읽습니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 칠엽수",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=5&fDay=8"
+    },
+    "130": {
+      "summary": "모란은 당대 중국에서 대표적인 관상화로 자리 잡으며 부귀의 상징으로 쓰였습니다. 송나라 주돈이는 「애련설」에서 모란을 부귀에 견주었고, 모란 그림에도 부귀영화를 바라는 뜻이 담겼습니다.",
+      "source_title": "한국민족문화대백과사전 · 모란도",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0018467"
+    },
+    "131": {
+      "summary": "최립은 바닷가 모래밭에 해당화가 가득 핀 풍경을 읊었습니다. 바다로 나가지 못하는 날에는 담 아래 핀 몇 가지를 보며 흰 물새와 성긴 비가 어우러진 해변을 떠올렸습니다. 해당화가 해변 풍경을 기억하게 하는 꽃으로 쓰인 사례입니다.",
+      "source_title": "한국고전종합DB · 간이집 제8권 · 해당화",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_0215A_0090_040_0450"
+    },
+    "134": {
+      "summary": "백합나무의 속명은 백합과 나무를 뜻하는 말을 합친 것입니다. 국립원예특작과학원은 종소명에 튤립을 닮은 꽃 모양이 반영돼 있다고 설명합니다.",
+      "source_title": "백합나무(튤립나무) 이야기",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fDay=13&fMonth=5"
+    },
+    "135": {
+      "summary": "붓꽃속의 이름은 그리스 신화의 무지개 여신 이리스와 연결됩니다. 일본 꽃말 자료는 이리스가 신들의 소식을 전한 이야기에서 붓꽃의 ‘좋은 소식’과 ‘메시지’라는 뜻이 나왔다고 설명합니다.",
+      "source_title": "붓꽃 이야기",
+      "source_url": "https://hananokotoba.com/iris/"
+    },
+    "136": {
+      "summary": "스타티스는 말려도 꽃의 색과 모양이 오래 남습니다. AND PLANTS는 이 특성에서 ‘변치 않는 마음’과 ‘영원히 변하지 않음’이라는 꽃말이 나왔다고 설명합니다. 이렇게 오래 남는 모습은 ‘영원한 사랑’을 떠올리게 합니다.",
+      "source_title": "AND PLANTS · 스타티스 꽃말",
+      "source_url": "https://andplants.jp/blogs/magazine/flowerlanguage-history"
+    },
+    "141": {
+      "summary": "꽃이 벌어진 모양이 용의 머리를 닮아 ‘용머리’라고 부른다고 국립수목원은 설명합니다. 이 모습은 용이 하늘로 오르는 ‘승천’이라는 꽃말을 떠올리게 합니다.",
+      "source_title": "용머리 이야기",
+      "source_url": "https://www.forest.go.kr/kna/webzine/2024/vol_169/s2.html"
+    },
+    "142": {
+      "summary": "불두화는 꽃차례가 씨를 맺지 않는 꽃으로만 이루어진 백당나무의 한 형태입니다. 경상북도 수목원 자료에는 사찰 뜰에 불두화를 심어 온 사례가 소개됩니다.",
+      "source_title": "불두화 이야기",
+      "source_url": "https://www.gb.go.kr/Main/open_contents/section/ftc/page.do?cmd=2&mnu_uid=6817&pageNo=32&sikmul_no=279&site_uid=0"
+    },
+    "143": {
+      "summary": "산자락 길에 피는 뻐꾹채를 오가는 길손의 모습에 빗대어 ‘나그네’라는 꽃말이 붙었을 것이라는 해석이 있습니다.",
+      "source_title": "뻐꾹채 이야기",
+      "source_url": "https://v.daum.net/v/VOveujTNxM"
+    },
+    "146": {
+      "summary": "찔레꽃은 한국 대중문화에서 고향을 그리는 소재로도 쓰였습니다. KTV는 백난아가 1942년에 부른 노래 〈찔레꽃〉이 광복 이후 다시 유행하며 고향을 떠난 사람들의 향수를 담았다고 소개합니다.",
+      "source_title": "찔레 이야기",
+      "source_url": "https://m.ktv.go.kr/program/again/view?content_id=725419&program_id=PG2240033D"
+    },
+    "148": {
+      "summary": "노루오줌이라는 이름은 땅속 뿌리에서 나는 냄새를 노루의 오줌 냄새에 빗댄 데서 왔다고 북부지방산림청은 설명합니다.",
+      "source_title": "노루오줌 이야기",
+      "source_url": "https://north.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1009&mn=UNRT_03_03&nttId=400190"
+    },
+    "150": {
+      "summary": "태산목의 커다란 흰 꽃은 넓은 그릇처럼 펼쳐집니다. 스탠퍼드대학교의 수목 자료는 ‘큰 꽃’을 뜻하는 종소명 그란디플로라가 이처럼 큰 꽃에서 왔다고 설명합니다.",
+      "source_title": "태산목 이야기",
+      "source_url": "https://trees.stanford.edu/ENCYC/MAGgr.htm"
+    },
+    "151": {
+      "summary": "최립은 개울가에 흔히 피는 패랭이꽃을 보고, 들의 소박한 기품을 끝내 간직한 모습이 늙어 벼슬하는 자신과 닮았다고 읊었습니다. 가까운 곳에서 피는 꽃에 자신의 처지와 성품을 비춘 사례입니다.",
+      "source_title": "한국고전종합DB · 간이집 제8권 · 패랭이꽃",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_0215A_0090_040_0460"
+    },
+    "152": {
+      "summary": "플록스의 이름은 그리스어로 ‘불꽃’을 뜻하는 말에서 왔습니다. 국립원예특작과학원은 줄기 끝에 진분홍색 꽃이 모여 핀 모습에서 불타는 정열을 떠올립니다. 이런 색과 이름을 ‘내 가슴은 정열에 불타고 있습니다’라는 꽃말과 함께 볼 수 있습니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 플록스",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=5&fDay=31"
+    },
+    "155": {
+      "summary": "중국에서는 꼬리조팝나무를 수선국이라 부릅니다. 한국민족문화대백과사전은 전쟁터에서 숨진 아버지의 무덤가에서 수선이라는 여인이 꽃을 가져왔고 그 이름을 따 수선국이라고 불렀다는 고사를 소개합니다.",
+      "source_title": "꼬리조팝나무 이야기",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0052732"
+    },
+    "156": {
+      "summary": "그리스 신화에서 무지개의 여신 이리스는 신들의 소식을 전하는 사자였습니다. 일본 꽃말 자료는 붓꽃속에 전해지는 ‘좋은 소식’이라는 꽃말을 이 이야기와 연결하며, 꽃창포에도 이와 비슷한 ‘기쁜 소식’이라는 뜻을 소개합니다.",
+      "source_title": "花言葉-由来 · 꽃창포 꽃말",
+      "source_url": "https://hananokotoba.com/iris/"
+    },
+    "158": {
+      "summary": "하얀 꽃이 핀 모습이 쌀밥을 닮아 이팝나무라는 이름이 붙었다고 합니다. 거제 덕포동에서는 꽃이 풍성하게 피면 풍년이 들 것으로 믿었고, 오래된 이팝나무 아래에서 마을의 안녕을 비는 제사를 지냈습니다.",
+      "source_title": "거제 덕포동 이팝나무 안내판",
+      "source_url": "https://www.heritage.go.kr/heri/cul/culGuidePostDetail.do?ccbaCpno=2333800950000&ccgbGbtype=IND&ccgbGbtypeNo=1&pageNo=1_1_5_0"
+    },
+    "159": {
+      "summary": "전승에 따르면 눈에 길이 막힌 겨울에 스님을 기다리다 숨진 동자의 무덤에서 이듬해 붉은 꽃이 피었습니다. 마을로 향하는 길을 바라보듯 피어난 꽃을 동자꽃이라 불렀다고 전합니다.",
+      "source_title": "동자꽃 이야기",
+      "source_url": "https://www.gb.go.kr/page/13602/12272.do"
+    },
+    "160": {
+      "summary": "메꽃은 땅속줄기가 여러 방향으로 길게 뻗고, 그 줄기에서 새순이 올라옵니다. 국립원예특작과학원은 땅 밑으로 끊임없이 퍼지는 이 모습에서 ‘서서히 깊숙이 들어가다’라는 꽃말이 붙었을 것으로 풀이합니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 메꽃",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=6&fDay=8"
+    },
+    "162": {
+      "summary": "서양 기독교 미술에서 흰 백합의 한 종인 마돈나 백합은 성모 마리아를 나타냅니다. 중세와 르네상스의 수태고지 그림에서 마리아 곁에 이 꽃이 놓이는 관습은 흰 백합이 순결의 상징으로 읽히는 배경입니다.",
+      "source_title": "영문 위키백과 · Lilium",
+      "source_url": "https://en.wikipedia.org/wiki/Lilium#In_culture",
+      "related_example": {
+        "summary": "1475년 무렵 프랑스에서 만든 필사본 《Chapelet de virginité》도 신앙의 덕목을 다섯 꽃으로 표현하며, 그중 백합을 순결과 연결합니다.",
+        "source_title": "The Morgan Library & Museum · Chapelet de virginité",
+        "source_url": "https://www.themorgan.org/manuscript/76787"
+      }
+    },
+    "163": {
+      "summary": "작은 꽃들이 바깥쪽부터 차례로 피면 둥근 꽃 고리가 보입니다. 붉은 버베나의 ‘단결’은 그 고리를 사람들의 결속에 빗댄 꽃말이라고 합니다.",
+      "source_title": "버베나 이야기",
+      "source_url": "https://hananokotoba.com/t0718/"
+    },
+    "165": {
+      "summary": "분꽃은 낮 동안 꽃을 닫고 있다가 늦은 오후에 피고, 해가 진 뒤 향기를 퍼뜨립니다. 잉그램은 사람들이 활동하는 낮을 피해 꽃을 여는 모습을 수줍은 태도에 빗대어 ‘수줍음’을 설명했습니다.",
+      "source_title": "John Ingram · Flora Symbolica (1869) · PDF 229쪽",
+      "source_url": "https://archive.org/details/florasymbolica00ingr/page/n228/mode/1up"
+    },
+    "167": {
+      "summary": "아가판서스라는 이름은 그리스어로 사랑과 꽃을 뜻하는 말에서 왔습니다. ‘사랑의 편지’와 ‘사랑이 찾아옴’이라는 꽃말은 이 이름에 담긴 ‘사랑의 꽃’이라는 뜻에서 비롯되었다고 합니다.",
+      "source_title": "花言葉-由来 · 아가판서스 꽃말",
+      "source_url": "https://hananokotoba.com/agapanthus/"
+    },
+    "168": {
+      "summary": "아게라텀은 초여름부터 가을까지 꽃을 피우고 꽃빛도 오래 간직합니다. HanaPrime은 이 꽃이 튼튼하게 자라는 모습에서 ‘신뢰’라는 꽃말이 나왔다고 설명합니다.",
+      "source_title": "HanaPrime · 아게라텀 꽃말",
+      "source_url": "https://hanaprime.jp/language-flower/ageratos/"
+    },
+    "170": {
+      "summary": "멕시코의 ‘죽은 자의 날’에는 아프리칸매리골드를 제단과 무덤에 놓습니다. 밝은 빛깔과 향기가 세상을 떠난 가족을 집으로 이끈다는 믿음에서 이 꽃은 죽은 이를 기억하고 맞이하는 상징이 됐습니다.",
+      "source_title": "영문 위키백과 · Day of the Dead",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead#Altars_(ofrendas)"
+    },
+    "171": {
+      "summary": "길고 곧은 꽃대가 홀로 서 있는 모습을 슬픔에 잠겨 그 자리에 멈춰 선 사람에 빗대어 ‘무한한 슬픔’이라는 꽃말이 붙었다는 설명이 있습니다.",
+      "source_title": "알리움 이야기",
+      "source_url": "https://greensnap.jp/article/8918"
+    },
+    "172": {
+      "summary": "엉겅퀴의 잎 가장자리에는 뾰족한 가시가 있습니다. 이 특징은 ‘건드리지 마세요’라는 꽃말을 떠올리게 합니다.",
+      "source_title": "엉겅퀴 이야기",
+      "source_url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=63&menuId=114"
+    },
+    "173": {
+      "summary": "인동의 덩굴은 가까운 식물을 감아 오릅니다. HanaPrime은 감긴 채 떨어지지 않는 모습에 빗대어 인동에 ‘헌신적인 사랑’과 같은 뜻이 붙었다고 소개합니다.",
+      "source_title": "인동 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/honeysuckle/"
+    },
+    "175": {
+      "summary": "복주머니란은 꽃 아래쪽에 주머니처럼 부푼 꽃잎이 있습니다. 일본에서는 이 모양을 무장 다이라노 아쓰모리가 갑옷 등 뒤에 달았던 넓은 천에 빗대어 ‘아쓰모리소’라고 불렀다고 전합니다.",
+      "source_title": "花の持つ言葉 · 복주머니란(개불알꽃) 이야기",
+      "source_url": "https://www.language-of-flowers.com/hana/se-474/"
+    },
+    "176": {
+      "summary": "채송화가 속한 포르툴라카속의 이름은 작은 문을 뜻하는 라틴어에서 왔다는 설이 있습니다. 익은 열매의 뚜껑이 떨어지며 입구가 열리는 모습을 빗댄 이름입니다.",
+      "source_title": "채송화 이야기",
+      "source_url": "https://hananokotoba.com/hananonamae-12/"
+    },
+    "177": {
+      "summary": "펠프스의 1852년 꽃말 목록에는 초롱꽃이 속한 캄파눌라속을 ‘감사’의 상징으로 기록했습니다. 19세기 미국의 한 식물학 교재에서 종 모양 꽃을 감사 인사에 연결한 사례입니다.",
+      "source_title": "뉴욕식물원 도서관 · 꽃말 색인",
+      "source_url": "https://libguides.nybg.org/c.php?g=655076&p=4597819"
+    },
+    "178": {
+      "summary": "풍접초의 길고 가느다란 수술은 꽃 밖으로 길게 뻗습니다. 이 모습이 거미 다리처럼 보여 영어권에서 ‘스파이더 플라워’라고 부릅니다.",
+      "source_title": "풍접초(클레오메) 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/cleome-houtteana/"
+    },
+    "179": {
+      "summary": "토레니아의 두 수술은 꽃 안에서 끝이 서로 닿습니다. 코넬대학교는 그 모양이 새의 두 갈래 뼈를 닮아 영어 이름 ‘위시본 플라워’가 붙었다고 설명합니다.",
+      "source_title": "토레니아 이야기",
+      "source_url": "https://gardening.cornell.edu/homegardening/scene4723.html"
+    },
+    "181": {
+      "summary": "영국 왕립원예협회가 비교한 옛 꽃말 문헌에는 프렌치매리골드(Tagetes patula)가 ‘질투’를 뜻하는 사례가 있습니다. 이는 옛 영국에서 쓰인 별도의 꽃말입니다.",
+      "source_title": "프렌치매리골드 이야기",
+      "source_url": "https://www.rhs.org.uk/about-us/pdfs/publications/lindley-library-occasional-papers/volume-ten.pdf#page=80"
+    },
+    "183": {
+      "summary": "과꽃의 꽃잎을 한 장씩 떼면서 상대가 자신을 좋아하는지 점치는 데 썼다고 합니다. ‘믿는 사랑’이라는 꽃말은 이 사랑점에서 비롯됐다는 설명이 있습니다.",
+      "source_title": "과꽃 이야기",
+      "source_url": "https://hananokotoba.com/t1128/"
+    },
+    "185": {
+      "summary": "경상북도가 소개한 전승에는 동생들을 위해 쑥을 캐던 대장장이의 딸이 등장합니다. 이야기는 꽃의 연보라색과 노란 꽃술을 딸이 지니던 구슬에, 기다란 꽃대를 사냥꾼을 기다리는 모습에 빗댑니다.",
+      "source_title": "쑥부쟁이 이야기",
+      "source_url": "https://www.gb.go.kr/forest/page/13602/12272.do"
+    },
+    "187": {
+      "summary": "나팔꽃은 아침에 활짝 피었다가 그날 안에 시듭니다. 국립원예특작과학원은 피어 있을 때의 생기와 하루 만에 지는 짧은 시간을 나란히 놓고, 그 모습에서 ‘기쁨’과 ‘덧없는 사랑’을 읽습니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 나팔꽃",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=7&fDay=5"
+    },
+    "188": {
+      "summary": "달맞이꽃은 저녁에 꽃을 열어 밤 동안 피어 있습니다. 국립원예특작과학원의 글은 달빛 아래 밤새 꽃을 피운 모습을 누군가를 기다리는 모습에 비유해 ‘기다림’이라는 꽃말을 풀어냅니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 달맞이꽃",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=7&fDay=6"
+    },
+    "189": {
+      "summary": "농촌진흥청 자료는 닭의장풀의 꽃 모양을 수탉의 벼슬에 빗대어 이름을 붙였다고 설명합니다. 이 꽃은 ‘달개비’라는 이름으로도 불립니다.",
+      "source_title": "닭의장풀 이야기",
+      "source_url": "https://www.rda.go.kr/download_file/act/bookcafe064.PDF#page=150"
+    },
+    "191": {
+      "summary": "경주 오유리에는 등나무 꽃을 말려 신혼부부의 이부자리에 넣으면 부부 사이가 좋아진다는 풍습이 전해졌습니다. 함께 사는 사람의 사이가 가까워지기를 바랐던 이 풍습에서 등나무의 ‘결속’과 닿는 뜻을 볼 수 있습니다.",
+      "source_title": "한국민족문화대백과사전 · 꽃",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0011255"
+    },
+    "193": {
+      "summary": "디기탈리스는 긴 꽃대에 반점이 있는 종 모양의 꽃을 여러 송이 달고 차례로 피웁니다. 국립원예특작과학원은 한눈에 들어오는 이 꽃차례에서 ‘화려’와 ‘열애’를 떠올린다고 설명합니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 디기탈리스",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=7&fDay=11"
+    },
+    "194": {
+      "summary": "참나리의 영어 이름은 ‘타이거 릴리’입니다. 선명한 주황색 꽃잎에 어두운 반점이 흩어져 있어 호랑이를 떠올리게 합니다.",
+      "source_title": "참나리 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/lilium-lancifolium/"
+    },
+    "196": {
+      "summary": "매발톱꽃에는 꽃잎 뒤쪽으로 굽어 나온 부분이 있습니다. 일본에서는 이 모양을 삼실을 감던 도구에 빗대어 ‘오다마키’라고 불렀습니다. 이 자료는 서양 매발톱류에서 복잡한 꽃 모양을 방향을 잃은 모습에 빗대어 ‘우둔’이라는 뜻을 설명합니다.",
+      "source_title": "花の持つ言葉 · 매발톱꽃 이야기",
+      "source_url": "https://www.language-of-flowers.com/hana/se-721/"
+    },
+    "199": {
+      "summary": "무궁화 홑꽃은 새벽에 피고 저녁에 지지만, 나무는 여름부터 가을까지 새 꽃을 잇달아 피웁니다. 한 송이가 진 자리에서 다른 송이가 피기를 약 백 일간 이어가는 모습은 도감의 ‘끈기’를 떠올리게 합니다.",
+      "source_title": "한국민족문화대백과사전 · 무궁화",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0018949"
+    },
+    "201": {
+      "summary": "종이처럼 바스락거리는 포엽은 말린 뒤에도 모양이 오래 유지됩니다. 영국 왕립원예협회는 밀짚꽃에 ‘시들지 않는 꽃’이라는 뜻의 이름도 쓰인다고 소개합니다. 이 성질은 ‘항상 기억하라’라는 꽃말을 떠올리게 합니다.",
+      "source_title": "밀짚꽃 이야기",
+      "source_url": "https://www.rhs.org.uk/plants/184125/xerochrysum-bracteatum/details"
+    },
+    "202": {
+      "summary": "만병초와 같은 석남류의 꽃말 ‘위엄’은 꽃송이들이 한데 모여 화려하고 당당하게 피는 모습에서 비롯됐다고 전합니다.",
+      "source_title": "만병초 이야기",
+      "source_url": "https://hananokotoba.com/shakunage/"
+    },
+    "204": {
+      "summary": "흰 테두리가 있는 잎이 눈 내린 모습처럼 보이는 설악초는 축하 자리에 쓰이기도 합니다. HanaPrime은 결혼식이나 축하 행사에서 건네던 관습과 ‘축복’이라는 꽃말을 연결해 설명합니다.",
+      "source_title": "설악초 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/snow-on-the-mountain/"
+    },
+    "206": {
+      "summary": "물 위에 뜬 잎 사이로 가장자리가 잘게 갈라진 노란 꽃이 피어납니다. 생생비즈는 수면 위에 작은 꽃이 떠 있는 듯한 모습을 ‘수면의 요정’이라는 꽃말과 연결해 소개합니다.",
+      "source_title": "노랑어리연꽃 이야기",
+      "source_url": "https://v.daum.net/v/fBfl0tphLF"
+    },
+    "207": {
+      "summary": "일본 꽃말 자료는 흰 수련의 맑은 인상에서 ‘맑은 마음’이라는 꽃말이 나왔다고 설명합니다. 고대 이집트에서 수련을 태양의 상징으로 여긴 데서 ‘신앙’이라는 꽃말도 유래했다고 전합니다.",
+      "source_title": "花言葉-由来 · 수련 꽃말",
+      "source_url": "https://hananokotoba.com/suiren/"
+    },
+    "208": {
+      "summary": "땅채송화는 남쪽 바닷가의 돌이나 바위 주변에서도 잘 자랍니다. 생생비즈는 이런 환경에서 잘 자라는 모습을 ‘씩씩함’이라는 꽃말과 연결해 소개합니다.",
+      "source_title": "땅채송화 이야기",
+      "source_url": "https://v.daum.net/v/4pGrwvYc3t"
+    },
+    "209": {
+      "summary": "일본의 옛 시가집 《만요슈》에서 야마노우에노 오쿠라는 가을에 감상하는 일곱 풀을 읊으며 싸리꽃을 맨 먼저 들었습니다. 싸리꽃이 가을의 정취를 담는 소재로 쓰인 문학 기록이며, 꽃말 ‘생각’의 유래는 이 자료에서 확인되지 않습니다.",
+      "source_title": "일본 국립국회도서관 레퍼런스 협동 데이터베이스 · 사세보시립도서관의 가을 일곱 풀 조사 사례",
+      "source_url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000287512&page=ref_view"
+    },
+    "210": {
+      "summary": "제1차 세계대전 때 존 매크레이는 전몰자의 무덤 사이에 핀 붉은 꽃양귀비를 시에 담았습니다. 그 시에 감명받은 모이나 마이클 등이 붉은 꽃양귀비를 달기 시작하면서 전쟁에서 숨진 사람을 기억하는 상징으로 자리 잡았습니다.",
+      "source_title": "영문 위키백과 · Remembrance poppy",
+      "source_url": "https://en.wikipedia.org/wiki/Remembrance_poppy#Origins"
+    },
+    "212": {
+      "summary": "일본 세타가야 전승에 따르면, 도키와 공주의 편지를 나르던 흰 해오라기가 땅에 떨어진 자리에 날개를 펼친 새를 닮은 꽃이 피었다고 합니다. 일본 꽃말 자료는 이 전승을 ‘꿈에서라도 만나고 싶다’라는 꽃말과 연결해 소개합니다.",
+      "source_title": "花言葉.net · 해오라비난초 꽃말",
+      "source_url": "https://hanakotoba.net/sagisou/"
+    },
+    "215": {
+      "summary": "상사화는 잎이 사라진 뒤에 꽃이 피어 둘이 한자리에 나타나지 않습니다. 옛이야기에서는 이 모습을 서로를 그리워하면서도 만날 수 없는 연인에 빗댔습니다. 도감의 ‘기대’와 ‘순결한 사랑’을 이 전설과 함께 읽을 수 있습니다.",
+      "source_title": "한국민족문화대백과사전 · 식물 유래담",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0032560"
+    },
+    "217": {
+      "summary": "《임하필기》에는 정홍순이 청나라 연경에서 가져온 능소화를 심자 몇 해 만에 소나무 사이로 뻗어 자랐다는 기록이 있습니다. 이 글은 붉은 꽃이 볼 만하다고 적고, 들여온 능소화를 이후에도 이어 길렀다고 전합니다.",
+      "source_title": "한국고전종합DB · 임하필기 제28권 · 연경의 기이한 꽃",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_1432A_0310_010_1170"
+    },
+    "219": {
+      "summary": "가을바람에 흔들리는 마타리의 작고 여린 꽃이 우아한 인상을 주어 ‘미인’이라는 꽃말이 붙었다고 합니다.",
+      "source_title": "花言葉-由来 · 마타리 꽃말",
+      "source_url": "https://hananokotoba.com/ominaeshi/"
+    },
+    "221": {
+      "summary": "일본 꽃말 자료는 연인을 평생 기다린 젊은 여성의 이야기에서 도라지의 꽃말 ‘성실’과 ‘영원한 사랑’이 유래했다는 전승을 소개합니다.",
+      "source_title": "花言葉-由来 · 도라지 꽃말",
+      "source_url": "https://hananokotoba.com/kikyou/"
+    },
+    "225": {
+      "summary": "바위솔은 흙이 적은 바위틈이나 기와 위에서도 자랍니다. 이처럼 척박한 곳에서 꾸준히 자라는 모습을 ‘근면’이라는 꽃말과 연결한 해석이 있습니다.",
+      "source_title": "바위솔 이야기",
+      "source_url": "https://plants.im/en/flower/orostachys-japonica"
+    },
+    "226": {
+      "summary": "봉선화는 열매가 익으면 껍질이 탄력 있게 터지면서 씨를 튀겨 퍼뜨립니다. 가볍게 건드렸을 때도 씨를 흩뿌리는 익은 열매를 보면 ‘나를 건드리지 마세요’라는 꽃말이 왜 이 꽃과 어울리는지 알 수 있습니다.",
+      "source_title": "한국민족문화대백과사전 · 봉선화",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0023927"
+    },
+    "227": {
+      "summary": "꽃을 둘러싼 포엽의 선명한 분홍빛과 자줏빛이 강렬한 인상을 주어 ‘정열’이라는 꽃말이 붙었다고 합니다.",
+      "source_title": "부겐빌리아 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/bougainvillea/"
+    },
+    "228": {
+      "summary": "부레옥잠이 물 위에서 빠르게 번져 수면을 뒤덮는 모습이 ‘승리’를 떠올리게 한다는 해설이 있습니다.",
+      "source_title": "부레옥잠 이야기",
+      "source_url": "https://v.daum.net/v/54tmtnA8pv"
+    },
+    "229": {
+      "summary": "하와이무궁화는 한 송이가 오래 머물지 않고 새 꽃을 잇달아 피웁니다. HanaPrime은 하루 남짓 피었다 지는 꽃의 덧없는 아름다움에서 ‘섬세한 아름다움’이라는 뜻이 나왔다고 설명합니다.",
+      "source_title": "하와이무궁화 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/hibiscus/"
+    },
+    "233": {
+      "summary": "연꽃은 진흙에 뿌리를 두고도 물 위에 맑은 꽃을 피웁니다. 불교에서는 이 모습을 더러움에 물들지 않는 덕에 빗대어 청정함의 상징으로 삼았고, 불보살이 앉는 자리도 연꽃 모양으로 만들었습니다. 도감의 ‘청결’과 ‘신성’을 이해할 수 있는 배경입니다.",
+      "source_title": "한국민족문화대백과사전 · 연화좌",
+      "source_url": "https://encykorea.aks.ac.kr/Article/E0037025"
+    },
+    "235": {
+      "summary": "이곡은 연성사의 옥잠화를 읊으며 홀로 절을 찾아 꽃을 보고, 승려와 노래와 거문고를 나누는 장면을 그렸습니다. 옥잠화를 사찰에서 조용히 감상하는 모습이 담긴 고려 시대의 시입니다.",
+      "source_title": "한국고전종합DB · 가정집 제16권 · 연성사의 옥잠화 시에 차운하다",
+      "source_url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_0014A_0170_010_0500"
+    },
+    "236": {
+      "summary": "용담의 푸른빛이 도는 보라색 꽃에서 슬픔을 떠올린 것이 ‘슬퍼하고 있을 때의 당신이 좋다’라는 꽃말의 배경이라고 합니다.",
+      "source_title": "AND PLANTS · 용담 꽃말",
+      "source_url": "https://andplants.jp/blogs/magazine/birthflower-1020"
+    },
+    "240": {
+      "summary": "일본의 옛 시가집 《만요슈》에서 야마노우에노 오쿠라는 칡꽃을 가을에 감상하는 일곱 풀 가운데 하나로 노래했습니다. 칡꽃을 가을 풍경의 일부로 바라본 문학 기록이며, 꽃말 ‘사랑의 한숨’의 유래는 이 자료에서 확인되지 않습니다.",
+      "source_title": "일본 국립국회도서관 레퍼런스 협동 데이터베이스 · 사세보시립도서관의 가을 일곱 풀 조사 사례",
+      "source_url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000287512&page=ref_view"
+    },
+    "241": {
+      "summary": "칸나에 ‘존경’이라는 꽃말이 붙은 배경으로, 부처가 흘린 피에서 이 꽃이 피어났다는 전승이 소개됩니다.",
+      "source_title": "칸나 이야기",
+      "source_url": "https://hanaprime.jp/language-flower/canna-lily/"
+    },
+    "247": {
+      "summary": "물봉선의 익은 열매는 살짝 건드리기만 해도 껍질이 갈라지며 씨앗을 튕겨 냅니다. 농촌진흥청은 이 특징을 ‘나를 건드리지 마세요’라는 꽃말과 연결해 소개합니다.",
+      "source_title": "물봉선 이야기",
+      "source_url": "https://www.rda.go.kr/board/board.do?boardId=potobiz&dataNo=100000157266&mode=updateCnt&prgId=day_potobizEntry"
+    },
+    "249": {
+      "summary": "백양꽃이라는 이름은 전남 장성의 백양사 인근에서 처음 발견된 데서 왔다고 수원시 자료는 소개합니다. 붉은 꽃은 초가을 숲길에서 볼 수 있습니다.",
+      "source_title": "백양꽃 이야기",
+      "source_url": "https://news.suwon.go.kr/?mode=normal&p=24&page=5&reqIdx=202609030920326257&viewMode=view"
+    },
+    "251": {
+      "summary": "마가목의 일본 이름 ‘나나카마도’는 ‘일곱 아궁이’를 뜻합니다. 단단한 나무가 아궁이에 일곱 번 넣어도 쉽게 타지 않는다고 여긴 데서 붙었다는 이름 유래설이 있습니다.",
+      "source_title": "花の持つ言葉 · 마가목 이야기",
+      "source_url": "https://www.language-of-flowers.com/hana/se-379/"
+    },
+    "252": {
+      "summary": "모과의 ‘유혹’은 익은 열매에서 퍼지는 진한 향이 사람의 관심을 끄는 데 빗댄 뜻이라는 해석이 있습니다.",
+      "source_title": "모과 이야기",
+      "source_url": "https://plants.im/en/flower/pseudocydonia-sinensis"
+    },
+    "253": {
+      "summary": "맨드라미의 꽃이 붉게 물들면 수탉의 볏처럼 도드라집니다. 국립원예특작과학원은 이 선명한 붉은빛을 보고 여러 꽃말 가운데 ‘뜨거운 사랑’이 잘 어울린다고 설명합니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 맨드라미",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=9&fDay=9"
+    },
+    "254": {
+      "summary": "잎을 건드리면 잎이 오므라드는 미모사에는 그 반응에 빗댄 ‘예민함’이라는 꽃말이 있습니다. 케이트 그리너웨이의 1884년 꽃말 사전에도 이 식물을 가리키는 ‘Sensitive Plant’ 항목에 예민함을 뜻하는 말이 실려 있습니다.",
+      "source_title": "花しるべ · 미모사 꽃말",
+      "source_url": "https://hanashirube.jp/flower/mimosa/"
+    },
+    "255": {
+      "summary": "부산 양정동의 오래된 배롱나무는 고려 시대 인물인 정문도의 묘 앞에 서 있습니다. 후손들이 조상을 기리는 자리에 심고 가문의 번영을 빌었다고 전해집니다. 배롱나무가 떠난 사람을 기억하는 장소에 심긴 사례입니다.",
+      "source_title": "국가유산진흥원 · 부산 양정동 배롱나무",
+      "source_url": "https://www.kh.or.kr/brd/board/741/L/menu/740?bbIdx=107969&brdType=R&searchField=&searchText=&thisPage=1",
+      "related_example": {
+        "summary": "국가유산포털에서 부산 양정동 배롱나무의 사진과 지정 정보를 볼 수 있습니다.",
+        "source_title": "국가유산포털 · 부산 양정동 배롱나무",
+        "source_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=16%2C01680000%2C21%2C&pageNo=1_1_1_1"
+      }
+    },
+    "258": {
+      "summary": "헨리에타 뒤몽의 19세기 꽃말 책은 산사나무류를 ‘희망’, 그중에서도 사랑하는 사람을 향한 희망의 상징으로 소개합니다. 꽃이 핀 가지를 혼례에 썼다는 고대 그리스의 관습도 함께 기록했습니다.",
+      "source_title": "산사나무 이야기",
+      "source_url": "https://www.gutenberg.org/files/71779/71779-h/71779-h.htm"
+    },
+    "259": {
+      "summary": "붉은 살비아는 꽃잎과 꽃받침이 함께 선명한 붉은색을 띱니다. 일본 꽃말 자료에서는 그 모습이 타오르는 불꽃을 닮아 ‘불타는 마음’이라는 뜻이 붙었다고 설명합니다.",
+      "source_title": "花言葉.net · 살비아 꽃말",
+      "source_url": "https://hanakotoba.net/salvia/"
+    },
+    "260": {
+      "summary": "둥글고 굵은 몸체를 황금빛 가시가 둘러싸고 있어 ‘황금통 선인장’이라고도 불립니다. 서울대공원은 금호선인장의 별명을 이런 생김새로 설명합니다.",
+      "source_title": "금호선인장 이야기",
+      "source_url": "https://grandpark.seoul.go.kr/board/view/ko/S001003002007/B032.do?bbs_no=104295&pageIndex=1"
+    },
+    "263": {
+      "summary": "아래로 늘어져 피는 금강초롱의 꽃 모양을 전통 등롱인 청사초롱에 빗대어 이름을 붙였다고 합니다.",
+      "source_title": "금강초롱 이야기",
+      "source_url": "https://kfem.or.kr/ecologicalpreservation/?bmode=view&idx=17918581"
+    },
+    "266": {
+      "summary": "일본 도서관이 인용한 원예 백과사전에 따르면, 코스모스의 속명은 꽃의 아름다움에 빗대어 장식이나 아름다움을 뜻하는 그리스어 코스모스에서 따왔다고 합니다. 1935년 일본에서 새로 뽑은 ‘가을의 일곱 풀’에도 코스모스가 들었습니다.",
+      "source_title": "일본 국립국회도서관 레퍼런스 협동 데이터베이스 · 일본 도서관의 코스모스 조사 사례",
+      "source_url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000176973&page=ref_view"
+    },
+    "268": {
+      "summary": "투구꽃의 윗부분은 머리를 덮는 투구처럼 생겼습니다. 필립스는 꽃이 투구를 쓴 채 다른 꽃을 지켜 주는 기사처럼 보인다고 상상해, 투구꽃을 ‘기사가 지키는 용기’의 상징으로 소개했습니다.",
+      "source_title": "Henry Phillips · Floral Emblems · Knight-Errantry",
+      "source_url": "https://archive.org/details/floralemblems00phi"
+    },
+    "270": {
+      "summary": "고창에는 한 승려가 사랑하는 여인을 만날 수 없어, 애틋한 마음을 담아 절 주변에 꽃무릇을 심었다는 이야기가 전해집니다. 꽃이 필 때 잎이 없고 잎이 자랄 때 꽃이 없는 모습도 서로 만나지 못하는 이들의 그리움에 빗댔습니다. 도감의 ‘참사랑’과 함께 읽을 수 있는 지역 전승입니다.",
+      "source_title": "디지털고창문화대전 · 석산",
+      "source_url": "https://gochang.grandculture.net/gochang/toc/GC02800417"
+    },
+    "271": {
+      "summary": "부용의 부드럽고 단아한 꽃 모습에서 ‘섬세한 아름다움’이라는 꽃말이 나왔다고 합니다.",
+      "source_title": "花言葉-由来 · 부용(히비스커스) 꽃말",
+      "source_url": "https://hananokotoba.com/fuyou/"
+    },
+    "276": {
+      "summary": "목서가 속한 목서속의 학명 Osmanthus는 그리스어로 ‘향기’와 ‘꽃’을 뜻하는 말에서 왔습니다. 작은 꽃에서 퍼지는 향기가 속명에 담겨 있습니다.",
+      "source_title": "季節の花300 · 목서 이름 이야기",
+      "source_url": "https://www.hana300.com/kinmok.html"
+    },
+    "280": {
+      "summary": "산딸나무는 붉은 열매가 딸기를 닮은 데서 이름이 붙었습니다. 꽃이 필 때 꽃잎처럼 보이는 흰 부분은 가운데 작은 꽃들을 둘러싼 포엽입니다.",
+      "source_title": "산딸나무 이야기",
+      "source_url": "https://parks.seoul.go.kr/story/news/detailView.do?bIdx=2887&key=2604070028"
+    },
+    "283": {
+      "summary": "층꽃나무의 작은 꽃들은 잎겨드랑이마다 모여 달립니다. 이 꽃 무리가 줄기를 따라 여러 층으로 보여 ‘층꽃나무’라는 이름이 붙었다고 합니다.",
+      "source_title": "층꽃나무 이야기",
+      "source_url": "https://www.goesan.go.kr/archive/selectArchv.do?archvNo=1041&key=1019"
+    },
+    "293": {
+      "summary": "해국이라는 이름에는 ‘바닷가에서 자라는 국화’라는 뜻이 담겨 있습니다. 화성시 보타닉가든은 이 이름이 해안에 자라는 습성에서 왔다고 설명합니다.",
+      "source_title": "해국 이야기",
+      "source_url": "https://botanicgarden.hscity.go.kr/gardenvege/JeongVegImgView.jsp?board=jeongveg1&pcode=jeongvegW260224132841a43b4062-9beb-4e74-b23e-0dfb5b9ccb16"
+    },
+    "295": {
+      "summary": "괭이밥속의 이름 옥살리스는 ‘시다’라는 뜻의 그리스어에서 왔습니다. 잎과 줄기에 들어 있는 옥살산이 내는 신맛을 반영한 이름입니다.",
+      "source_title": "괭이밥(옥살리스) 이야기",
+      "source_url": "https://hananokotoba.com/hananonamae-3/"
+    },
+    "297": {
+      "summary": "일일초가 여름 내내 선명한 꽃을 잇달아 피우는 모습은 어린 시절의 즐거운 여름을 떠올리게 합니다. 일본 꽃말 자료는 ‘즐거운 추억’이라는 뜻을 이 모습과 연결해 설명합니다.",
+      "source_title": "일일초 이야기",
+      "source_url": "https://hananokotoba.com/nichinichisou/"
+    },
+    "298": {
+      "summary": "감국의 이름에는 달다는 뜻의 ‘감(甘)’이 들어 있습니다. 서울의 공원 자료는 감국을 차나 술에 쓰기도 하며, 비슷하게 생긴 산국과 달리 단맛도 느껴진다고 소개합니다.",
+      "source_title": "감국 이야기",
+      "source_url": "https://parks.seoul.go.kr/story/news/detailView.do?bIdx=2058&key=2604070028"
+    },
+    "299": {
+      "summary": "천일홍에서 꽃잎처럼 보이는 색깔 부분은 꽃을 감싸는 포엽입니다. 말린 뒤에도 이 부분의 빛깔이 오래 남아 ‘불후’와 ‘불변’을 떠올리게 합니다. AND PLANTS는 이 특성을 ‘불사’와 ‘변치 않는 사랑’이라는 꽃말의 배경으로 설명합니다.",
+      "source_title": "AND PLANTS · 천일홍 꽃말",
+      "source_url": "https://andplants.jp/blogs/magazine/birthflower-0814"
+    },
+    "300": {
+      "summary": "정읍에서는 구절초가 시민의 밝고 고상한 기상을 나타낸다고 보아 시화로 삼았습니다. 구절초라는 이름은 음력 9월 9일인 중양절에 꺾는 풀이라는 해석도 전해집니다. 가을에 이 꽃을 대했던 옛 풍습을 보여 주는 이야기입니다.",
+      "source_title": "디지털정읍문화대전 · 구절초",
+      "source_url": "https://jeongeup.grandculture.net/jeongeup/toc/GC09300386"
+    },
+    "302": {
+      "summary": "참취는 가을에 흰 꽃을 피우고, 봄에는 어린잎을 산나물로 먹습니다. 농촌여성신문은 밥상에서 오랫동안 사랑받은 이 산나물의 맛과 향을 ‘참맛’이라는 꽃말과 함께 소개합니다.",
+      "source_title": "참취 이야기",
+      "source_url": "https://www.rwn.co.kr/news/articleView.html?idxno=79243"
+    },
+    "303": {
+      "summary": "야고는 억새 뿌리에 붙어 자라는 기생식물입니다. 한국 근대 사료 DB에는 이런 생육 방식이 드러나는 ‘억새더부살이’라는 이름도 실려 있습니다. 꽃말 ‘더부살이’ 역시 이 모습을 떠올리게 합니다.",
+      "source_title": "야고 이야기",
+      "source_url": "https://db.history.go.kr/modern/level.do?levelId=sa_087r_0020_0060"
+    },
+    "305": {
+      "summary": "거베라의 화려한 꽃 모양과 여러 가지 색에서 ‘신비’라는 인상을 읽어 낸 해석이 있습니다. Plants.im은 이러한 해석을 소개하며 꽃말이 처음 붙은 시점은 알려져 있지 않다고 설명합니다.",
+      "source_title": "거베라 이야기",
+      "source_url": "https://plants.im/ko/flower/gerbera-jamesonii"
+    },
+    "308": {
+      "summary": "황량한 들판에 피어 있는 에리카의 모습이 외로움을 떠올리게 해 ‘고독’과 ‘쓸쓸함’이라는 꽃말이 붙었다고 합니다.",
+      "source_title": "AND PLANTS · 에리카 꽃말",
+      "source_url": "https://andplants.jp/blogs/magazine/flowerlanguage-helpme"
+    },
+    "325": {
+      "summary": "서울의 공원 자료는 향이 짙은 산국을 차나 술에 쓰는 사례를 소개합니다. 비슷하게 생긴 감국과 비교하면 산국은 쓴맛이 나는 것으로 알려져 있습니다.",
+      "source_title": "산국 이야기",
+      "source_url": "https://parks.seoul.go.kr/story/news/detailView.do?bIdx=2058&key=2604070028"
+    },
+    "326": {
+      "summary": "털머위라는 이름은 잎이 머위를 닮고 어린잎과 잎자루에 털이 나는 데서 왔습니다. 화성시 보타닉가든은 꽃이 드문 늦가을에도 털머위의 꽃을 볼 수 있다고 소개합니다.",
+      "source_title": "털머위 이야기",
+      "source_url": "https://botanicgarden.hscity.go.kr/gardenvege/plantstory.jsp"
+    },
+    "328": {
+      "summary": "협죽도의 ‘주의’와 ‘방심은 금물’은 식물에 독성이 있다는 점에서 비롯됐다고 전합니다.",
+      "source_title": "협죽도 이야기",
+      "source_url": "https://hananokotoba.com/kyouchikutou/"
+    },
+    "330": {
+      "summary": "비모란은 색이 선명한 부분을 녹색 선인장 위에 붙이는 접목 방식으로 키웁니다. 농촌진흥청이 한국의 대표적인 수출 화훼 품목으로 소개하는 이 선인장은 ‘세계 속의 한국’이라는 꽃말을 떠올리게 합니다.",
+      "source_title": "비모란선인장 이야기",
+      "source_url": "https://rda.go.kr/board/board.do?dataNo=100000814377&mode=view&prgId=day_farmprmninfoEntry"
+    },
+    "332": {
+      "summary": "처녀치마의 잎은 땅 가까이에서 사방으로 넓게 퍼집니다. 산림청 자료는 이 모습이 넓게 펼쳐진 치마폭을 연상시킨다고 설명합니다.",
+      "source_title": "처녀치마 이야기",
+      "source_url": "https://english.forest.go.kr/newkfsweb/cmm/fms/BoardFileDown.do?atchFileId=FILE_000000000735743&bbsId=&dwldHistYn=&fileSn=0#page=145"
+    },
+    "333": {
+      "summary": "구즈마니아의 속명은 스페인의 약제사이자 박물학자였던 아나스타시오 구스만을 기리기 위해 붙었습니다.",
+      "source_title": "구즈마니아 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/guzmania/"
+    },
+    "334": {
+      "summary": "왕갯쑥부쟁이는 서리가 내리는 늦가을에도 줄기 끝마다 연보라색 꽃을 가득 피웁니다. 농촌여성신문은 바닷가에서 펼쳐지는 이 늦가을 꽃 풍경을 ‘만추의 향연’이라는 꽃말과 함께 소개합니다.",
+      "source_title": "왕갯쑥부쟁이 이야기",
+      "source_url": "https://www.rwn.co.kr/news/articleView.html?idxno=79402"
+    },
+    "337": {
+      "summary": "국립원예특작과학원은 공작선인장의 화려한 꽃색과 활짝 펼쳐지는 모양을 ‘정열’이라는 꽃말에 빗대어 소개합니다. 진한 붉은색 꽃은 그런 인상을 주는 대표적인 예입니다.",
+      "source_title": "공작선인장 이야기",
+      "source_url": "https://nihhs.go.kr/usr/persnal/Flower_library.do?pageIndex=3"
+    },
+    "338": {
+      "summary": "극락조화라는 이름은 꽃 모양이 극락조라는 새를 닮아 붙었습니다. 국립원예특작과학원은 새처럼 보이는 크고 독특한 꽃에서 도감의 ‘신비’라는 뜻을 읽습니다.",
+      "source_title": "국립원예특작과학원 · 오늘의 꽃 · 극락조화",
+      "source_url": "https://www.nihhs.go.kr/usr/persnal/Flower_today.do?fMonth=12&fDay=3"
+    },
+    "339": {
+      "summary": "프랑스 식물학자 샤를 플뤼미에는 1703년 저서에서 독일 식물학자 레온하르트 푹스를 기려 이 식물에 후크시아라는 이름을 붙였습니다. 영어에서는 이 꽃의 자줏빛을 가리키는 색 이름으로도 쓰입니다.",
+      "source_title": "후크시아 이야기",
+      "source_url": "https://sterncenter.library.jhu.edu/early-book-collections/pocket-herbal-with-plant-specimen/"
+    },
+    "341": {
+      "summary": "덴드로비움의 화려한 꽃이 도도해 보일 만큼 눈길을 끄는 데서 ‘제멋대로인 미인’이라는 꽃말이 나왔다는 해석이 있습니다.",
+      "source_title": "덴드로비움 이야기",
+      "source_url": "https://hananokotoba.com/dendrobium/"
+    },
+    "342": {
+      "summary": "반다는 나무 등에 붙어 자라는 착생 난초입니다. 속명 Vanda는 ‘달라붙다’라는 뜻의 산스크리트어에서 왔다는 설이 있습니다.",
+      "source_title": "季節の花300 · 반다 이름 이야기",
+      "source_url": "https://www.hana300.com/banda0.html"
+    },
+    "343": {
+      "summary": "노스캐롤라이나주립대학교 자료는 칼랑코에라는 속명이 ‘떨어져 자라는 것’을 뜻하는 중국어에서 왔다는 설명을 소개합니다. 이 속에는 잎 가장자리에서 어린 개체가 돋아나는 종류도 있습니다.",
+      "source_title": "칼랑코에 이야기",
+      "source_url": "https://plants.ces.ncsu.edu/plants/kalanchoe/common-name/kalanchoe/"
+    },
+    "344": {
+      "summary": "엘라티오르베고니아의 원예 역사에는 육종가의 이름을 딴 ‘리거 엘라티오르’ 교배종이 등장합니다. 노스캐롤라이나주립대학교가 보관한 원예 자료에는 이 교배종이 유럽에서 널리 재배됐다는 기록이 남아 있습니다.",
+      "source_title": "엘라티오르베고니아 이야기",
+      "source_url": "https://hortscans.ces.ncsu.edu/uploads/e/l/elatior__54f0dfeeb5797.pdf#page=1"
+    },
+    "350": {
+      "summary": "헬레보러스의 한 종인 헬레보루스 니게르는 ‘크리스마스 장미’라고도 불립니다. 코넬대학교 자료가 소개한 전승에서는 아기 예수에게 줄 선물이 없던 소녀가 눈 위에 눈물을 흘렸고, 그 자리에 핀 꽃을 선물로 건넸다고 합니다.",
+      "source_title": "헬레보러스 이야기",
+      "source_url": "https://www.hort.cornell.edu/art/gallery/divinehort/divinehort.pdf#page=8"
+    },
+    "351": {
+      "summary": "호접란은 영어권에서 나방 난초라는 뜻의 ‘모스 오키드’로 불립니다. 날개를 펼친 곤충처럼 넓게 벌어지는 꽃 모양 때문에 붙은 이름입니다.",
+      "source_title": "팔레놉시스(호접란) 이야기",
+      "source_url": "https://www.rhs.org.uk/plants/phalaenopsis"
+    },
+    "353": {
+      "summary": "고목이나 바위에 붙어 자라는 풍란은 바람이 잘 통하고 공기 중 습도가 높은 곳을 좋아합니다. 함평군 자연생태공원은 이 생육 환경에서 풍란이라는 이름이 왔다고 소개합니다.",
+      "source_title": "풍란 이야기",
+      "source_url": "https://www.hampyeong.go.kr/ecopark/contentsView.do?pageId=ecopark70"
+    },
+    "355": {
+      "summary": "꽃이 드문 겨울에 화사하게 피어나는 모습은 ‘자랑’을 떠올리게 합니다. 생생비즈는 그 아름다움을 조용히 드러내는 모습에 빗대어 ‘겸손한 아름다움’이라는 꽃말을 해석합니다.",
+      "source_title": "애기동백 이야기",
+      "source_url": "https://v.daum.net/v/zUbufmf51r"
+    },
+    "359": {
+      "summary": "멕시코에서는 성탄 전야에 바칠 선물이 없던 소녀가 길에서 꺾어 온 풀을 예수 탄생 장면 앞에 놓자 붉게 물들었다는 전설이 전해집니다. 이 이야기는 포인세티아를 ‘성탄 전야의 꽃’이라 부르고 크리스마스 장식에 쓰는 전통을 설명합니다.",
+      "source_title": "South Dakota State University Extension · Cultural History of the Christmas Tree and Poinsettia",
+      "source_url": "https://extension.sdstate.edu/cultural-history-christmas-tree-and-poinsettia-cuetlaxochitl"
+    },
+    "361": {
+      "summary": "맥문동의 통통한 뿌리 부분은 보리알을 닮았고, 잎은 추운 겨울에도 쉽게 시들지 않습니다. 농촌진흥청 농사로는 이러한 특징이 이름의 ‘맥’과 ‘동’에 담겼다고 설명합니다.",
+      "source_title": "맥문동 이야기",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=205079&menuId=PS04104"
+    },
+    "363": {
+      "summary": "농촌진흥청 자료는 돈나무의 열매에서 나온 끈적한 액에 파리가 모여 한때 ‘똥나무’라고 불렸고, 이 이름이 일본에 전해지는 과정에서 ‘돈나무’로 바뀌었다는 이야기를 소개합니다.",
+      "source_title": "돈나무 이야기",
+      "source_url": "https://www.rda.go.kr/download_file/act/bookcafe001.PDF#page=52"
+    }
+  }
+}

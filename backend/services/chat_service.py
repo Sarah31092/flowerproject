@@ -1,4 +1,5 @@
 import json
+import re
 
 from openai import OpenAI
 
@@ -7,6 +8,20 @@ from backend.config import settings
 
 class MissingOpenAIKeyError(Exception):
     pass
+
+
+def winter_flower_context(message: str, history: list[dict[str, str]]) -> str:
+    for question in [message, *(item["content"] for item in reversed(history) if item["role"] == "user")]:
+        seasons = re.findall(r"(?<![가-힣])(?:봄(?!꽃말)|여름|가을|겨울)", question)
+        if seasons:
+            if "겨울" in seasons:
+                return (
+                    "겨울 추천 참고 자료: 동백꽃은 따뜻한 지역의 겨울 정원에 어울립니다. "
+                    "시클라멘은 밝고 서늘한 실내에 두기 좋은 꽃화분입니다. "
+                    "포인세티아의 붉은 포엽은 연말 실내 장식이나 선물에 어울립니다.\n"
+                )
+            break
+    return ""
 
 
 def create_flower_answer(
@@ -25,11 +40,15 @@ def create_flower_answer(
                 "당신은 Flower Garden의 친절한 꽃 추천 도우미입니다. "
                 "반드시 한국어로 따뜻하고 간결하게 답하세요. "
                 "아래 제공된 꽃 검색 자료를 등록된 꽃의 기준 정보로 사용해 "
-                "꽃 이름, 종류, 꽃말, 의미, 색상, 원산지, 개화 시기, 특징과 관리법을 설명하세요. "
-                "자료에 없는 사실은 추측하지 말고 확인할 수 없다고 말하세요. "
-                "사용자가 특정 꽃을 물었고 자료에 그 꽃이 있으면 반드시 그 정보를 먼저 설명하고, "
-                "자료에 있는 꽃을 등록되지 않았다고 말하지 마세요. "
-                "자료가 비어 있으면 현재 등록된 꽃 정보에서 찾을 수 없다고 안내하세요.\n"
+                "질문에 필요한 정보만 설명하세요. 이름을 지정한 질문에는 그 꽃을 우선하세요. "
+                "이전 대화에서 가리키는 꽃이나 용도를 파악하고 최신 질문의 조건을 우선하세요. "
+                "추천 질문에는 계절, 장소, 선물 대상, 색상 등 사용자가 말한 조건에 맞춰 "
+                "꽃 이름과 추천 이유를 구체적으로 답하세요. 개수를 지정하면 그 개수에 맞추세요. "
+                "계절에 어울리는 꽃과 그 계절에 야외에서 실제로 피는 꽃을 구분하세요. "
+                "검색 자료가 질문과 관련 없으면 사용하지 마세요. 검색 결과에 없어도 "
+                "확신하는 일반 원예 지식으로 답할 수 있지만, 해당 꽃이 사이트에 등록되어 있다고 단정하지 마세요. "
+                "정확한 품종이나 지역에 따라 달라지는 정보는 조건을 밝혀 주세요.\n"
+                f"{winter_flower_context(message, history)}"
                 f"꽃 검색 자료: {flower_context}"
             ),
         }

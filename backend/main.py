@@ -1,3 +1,4 @@
+from contextlib import asynccontextmanager
 from pathlib import Path
 import sys
 from urllib.parse import urlencode
@@ -17,10 +18,19 @@ from backend.mcp_server.server import mcp
 
 
 BASE_DIR = Path(__file__).resolve().parent
-app = FastAPI(title="AI 꽃 정보 검색")
+mcp_app = mcp.streamable_http_app()
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    async with mcp.session_manager.run():
+        yield
+
+
+app = FastAPI(title="AI 꽃 정보 검색", lifespan=lifespan)
 
 app.include_router(router)
-app.mount("/mcp", mcp.streamable_http_app())
+app.mount("/mcp", mcp_app)
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 templates = Jinja2Templates(directory=BASE_DIR / "templates")

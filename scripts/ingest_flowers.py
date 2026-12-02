@@ -1,4 +1,3 @@
-import json
 import sys
 from pathlib import Path
 
@@ -6,30 +5,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from backend.config import DATA_FILE
 from backend.services.vector_store import FlowerStore
 
 
-def document(flower: dict) -> str:
-    return (
-        f"{flower['name']}은(는) {flower['type']}이며 "
-        f"꽃말은 {flower['language']}이고 의미는 {flower['meaning']}이다. "
-        f"색상은 {flower['color']}, 원산지는 {flower['origin']}, "
-        f"개화 시기는 {flower['season']}이다."
-    )
-
-
 def main() -> None:
-    flowers = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     store = FlowerStore()
+    flowers = store.list_flowers(limit=None)
+    if not flowers:
+        raise SystemExit("꽃 데이터가 비어 있어 기존 인덱스를 유지합니다.")
 
-    old_ids = store.collection.get(include=[])["ids"]
-    if old_ids:
-        store.collection.delete(ids=old_ids)
-
+    old_ids = set(store.collection.get(include=[])["ids"])
+    ids = [f"flower-{i}" for i in range(len(flowers))]
     store.collection.upsert(
-        ids=[f"flower-{i}" for i in range(len(flowers))],
-        documents=[document(flower) for flower in flowers],
+        ids=ids,
+        documents=[flower["description"] for flower in flowers],
         metadatas=[{
             "name": flower["name"],
             "type": flower["type"],
@@ -40,6 +29,9 @@ def main() -> None:
             "season": flower["season"],
         } for flower in flowers],
     )
+    stale_ids = old_ids.difference(ids)
+    if stale_ids:
+        store.collection.delete(ids=sorted(stale_ids))
     print(f"{len(flowers)}개의 꽃 데이터를 ChromaDB에 저장했습니다.")
 
 

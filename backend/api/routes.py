@@ -6,7 +6,8 @@ from pydantic import BaseModel, Field
 
 from backend.services.chat_service import MissingOpenAIKeyError, create_flower_answer
 from backend.services.today_flower import (
-    MissingFlowerApiKey, TodayFlowerError, get_public_flower, get_today_flower, list_public_flowers,
+    ExcludedPublicFlower, MissingFlowerApiKey, TodayFlowerError,
+    get_public_flower, get_today_flower, list_public_flowers,
 )
 from backend.services.vector_store import FlowerStore
 
@@ -23,7 +24,7 @@ class SearchRequest(BaseModel):
 
 class ChatMessage(BaseModel):
     role: str = Field(pattern="^(user|assistant)$")
-    content: str = Field(min_length=1, max_length=500)
+    content: str = Field(min_length=1, max_length=4000)
 
 
 class ChatRequest(BaseModel):
@@ -46,6 +47,8 @@ def flower_detail(name: str):
 def today_flower():
     try:
         return get_today_flower()
+    except ExcludedPublicFlower:
+        raise HTTPException(status_code=404, detail="오늘의 꽃은 도감에 포함되어 있지 않습니다.") from None
     except MissingFlowerApiKey:
         raise HTTPException(status_code=503, detail="오늘의 꽃 API 키가 설정되지 않았습니다.") from None
     except TodayFlowerError as error:
@@ -70,6 +73,8 @@ def public_flower(data_no: int = Path(ge=1, le=9999)):
 
 
 def public_flower_error(error: TodayFlowerError) -> HTTPException:
+    if isinstance(error, ExcludedPublicFlower):
+        return HTTPException(status_code=404, detail="꽃 정보를 찾을 수 없습니다.")
     if isinstance(error, MissingFlowerApiKey):
         return HTTPException(status_code=503, detail="꽃 정보 API 키가 설정되지 않았습니다.")
     logger.warning("Public flower API failed: %s", error)

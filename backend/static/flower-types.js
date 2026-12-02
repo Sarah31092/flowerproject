@@ -155,7 +155,7 @@ function render() {
         return;
     }
 
-    list.innerHTML = visibleFlowers.map((flower, index) => {
+    list.innerHTML = visibleFlowers.map((flower) => {
         const name = escapeHtml(flower.korean_name || flower.name);
         const color = flower.reference_only ? referenceColorNames[flower.color] || flower.color : flower.color;
         const image = getFlowerImageUrl(flower);
@@ -170,7 +170,7 @@ function render() {
                     data-catalog-name="${escapeHtml(flower.reference_match?.name || flower.name)}" aria-label="${name} 상세 정보 보기">
                 <div class="flower-photo">
                     ${photo}
-                    <span class="flower-number">F. ${String(index + 1).padStart(2, "0")}</span>
+                    ${flower.original_number ? `<span class="flower-number">F. ${String(flower.original_number).padStart(2, "0")}</span>` : ""}
                 </div>
                 <div class="flower-info">
                     <div class="flower-meta">
@@ -253,6 +253,27 @@ function renderFlowerDetails(flower) {
     const description = document.getElementById("modal-flower-description");
     description.textContent = flower.reference_only && flower.description === flower.language ? "" : flower.description || "";
     description.lang = flower.description_lang || "ko";
+    const story = flower.flower_language_story || flower.reference_match?.flower_language_story;
+    const storySource = document.getElementById("modal-flower-story-source");
+    document.getElementById("modal-flower-story-summary").textContent =
+        story?.summary || "참고 문헌에서 이 꽃말의 유래를 확인하지 못했습니다.";
+    storySource.textContent = story?.source_title || "";
+    storySource.parentElement.hidden = !story;
+    if (story) {
+        storySource.href = story.source_url;
+    } else {
+        storySource.removeAttribute("href");
+    }
+    const example = story?.related_example;
+    document.getElementById("modal-flower-story-example").hidden = !example;
+    document.getElementById("modal-flower-story-example-summary").textContent = example?.summary || "";
+    const exampleSource = document.getElementById("modal-flower-story-example-source");
+    exampleSource.textContent = example?.source_title || "";
+    if (example) {
+        exampleSource.href = example.source_url;
+    } else {
+        exampleSource.removeAttribute("href");
+    }
     const catalogMatch = flower.reference_match?.reference_only ? undefined : flower.reference_match;
     renderFlowerMeanings("modal-flower-color-meanings", flower.color_meanings || catalogMatch?.color_meanings,
         ({color, meaning}) => `${color} · ${meaning}`);
